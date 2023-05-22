@@ -1,5 +1,5 @@
 The main processes in the sediment part of the model are:  
-* Splash detachment
+* [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
 * Flow detachment
 * Deposition
 * One and Two layer Sediment transport
