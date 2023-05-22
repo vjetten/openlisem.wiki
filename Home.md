@@ -25,7 +25,6 @@ This wiki is setup in three major sections:
 1. [Using OpenLISEM] : explanation to using OpenLISEM and creating a input dataset is given here.
 1. [Contributing to OpenLISEM] : here you can find information about how to contribute, planned development and known bugs
 
-
 **DISCLAIMER**  
 _No warranties, expressed or implied, are made that the computer programs described in
 this publication are free from errors or are consistent with any particular standard of
