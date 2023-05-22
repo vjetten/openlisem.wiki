@@ -32,3 +32,30 @@ Interception by roofs and raindrums is also modelled. The fraction of the rainfa
 
 # Storage
 
+Rainfall is first stored in micro depressions in the soil surface. When the water level in these depressions increases, runoff starts. At a micro-scale, runoff is a spatial process of ponds that fill up and overflow into each other. These ponds release little runoff until they fully overflow. Because of this runoff flow does not start immediately after the first rainfall hits the soil within LISEM. To estimate the fraction of water that is stored in these depressions, and the fraction that is used for runoff, the surface roughness is used to estimate the Micro Depression Storage (MDS). The equation for the MDS was determined by Kamphorst et al. (2000) from 221 digital elevation models of various types of micro relief, in a wide variety of agricultural circumstances and soil types. The analysis is based on Digital Elevation Models (DEMs) of with a spatial resolution of roughly 1{\ m}^2.
+
+$$MDS=0.243\ RR+0.010\ RR^2+\ 0.012RR\ S$$
+
+with  
+$MDS$ the micro depressional storage $(m)$  
+$S$ the slope $(m\ m^{-1})$  
+$RR$ the standard deviation of the surface heights $(mm)$.  
+
+The flow width for runoff is furthermore changed depending on the estimated ponded area. The ponded fraction of a cell is given by (Jetten and De Roo, 2001):  
+$$f_{pa}=1-e^{-a\ (\ h)}$$  
+
+with
+$f_{pa}$ the fraction of the cell area that is covered by ponds $(-)$  
+$h$ the average water depth $(mm)$  
+and  
+$$a=1.406\ RR^{-0.924}$$  
+
+It is assumed that after the water volume in a cell reaches 10 percent of the micro depressions storage, the volume of water that is used for runoff is given by:
+
+$${\ h}_{runoff}=max{\left(0.0,\ \left(\ h-SDS\right)\ast\ \left(1-e^{-h\ \frac{h-SDS}{MDS-SDS}}\right)\right)}$$
+
+with  
+$h_{runoff}$ the height of the water that is used for runoff $(mm)$  
+$SDS$ the water height at which runoff starts $(=0.1\ MDS ) (mm)$  
+
+When the MDS is completely filled, all remaining water is used for runoff. 
