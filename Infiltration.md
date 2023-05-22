@@ -38,3 +38,11 @@ with
 $f_{pot}$ the potential infiltration rate $(m\ s^{-1})$  
 
 This method can be applied for both a 1 layer or 2 layer system. Beneath these layers, an open or closed boundary can be chosen.
+
+### $\psi$ estimates
+
+The value of $\psi$, described as the capillary pressure at the wetting front (Rawls 1983), has to be found emperically. If no accurate data for a specific location is available, the value can be estimate based on soil texture of $K_s$. In OpenLISEM a fit through the emperical data of Rawls et al. 1983 is used to estimate $\psi$ based on the give $K_s$:  
+
+$$\psi = e^{-0.3382\ log(K_s) + 3.3425}$$
+
+The $\psi$ is limited to never exceed the bubbling pressure.
