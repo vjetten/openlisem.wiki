@@ -13,7 +13,7 @@ $$d={\frac{{(D}_{50}+\ 5)}{300}}^{0.25}$$
   
 with  
 $D_{50}$ the median grain diameter $(m)$  
-Detachment and deposition are based on the [settling velocity]() for the median grain diameter. The deposition rate is proportional to this settling velocity. 
+Detachment and deposition are based on the [settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) for the median grain diameter. The deposition rate is proportional to this settling velocity. 
 
 $$dep=\ \ w_s\ B\ C$$  
 
