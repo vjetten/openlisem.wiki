@@ -12,7 +12,7 @@
   * Steady state flow
 * [Sediment](https://github.com/vjetten/openlisem/wiki/Sediment)
   * [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
-  * Erosion - flow detachment  
+  * [Erosion - flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion)  
   * Settling Velocity
   * Sediment Transport
   * Diffusion
