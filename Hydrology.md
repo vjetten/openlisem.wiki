@@ -1,5 +1,5 @@
 The main processes in the hydrological part of the model are:
-* Rainfall
+* [Rainfall](https://github.com/vjetten/openlisem/wiki/Precipitation)
 * Interception
 * Storage
 * Kinematic Wave
