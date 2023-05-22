@@ -10,7 +10,7 @@
   * Surface flow
     * [1D kinematic wave](https://github.com/vjetten/openlisem/wiki/Flow:-1D-kinematic-wave)
   * Steady state flow
-* Sediment
+* [Sediment](https://github.com/vjetten/openlisem/wiki/Sediment)
   * Splash
   * Erosion - flow detachment
   * Settling Velocity
