@@ -27,7 +27,7 @@ This wiki is setup in three major sections:
 
 **DISCLAIMER**  
 _No warranties, expressed or implied, are made that the computer programs described in
-this publication are free from errors or are consistent with any particular standard of
+this wiki are free from errors or are consistent with any particular standard of
 programming language, or that they will meet a user's requirement for any particular
 application._
 
