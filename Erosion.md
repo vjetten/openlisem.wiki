@@ -6,8 +6,11 @@ $\omega$ the stream power $(m\ s^{-1})$
 $\omega_{cr}$ the critical stream power $(m\ s^{-1})$$  
 $\rho_s$ is the density of the sediment material $(kg\ m^{-3})$  
 and  
+
 $$c={\frac{{(D}_{50}+\ 5)}{0.32}}^{-0.6}$$  
-$$d={\frac{{(D}_{50}+\ 5)}{300}}^{0.25}$$  
+
+$$d={\frac{{(D}_{50}+\ 5)}{300}}^{0.25}$$
+  
 with  
 $D_{50}$ the median grain diameter $(m)$  
 Detachment and deposition are based on the [settling velocity]() for the median grain diameter. The deposition rate is proportional to this settling velocity. 
