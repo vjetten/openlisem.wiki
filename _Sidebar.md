@@ -28,3 +28,10 @@
   * Input
   * Output
 * Running OpenLISEM
+
+## 3. Contributing to OpenLISEM
+* Reporting a bug
+* Contributing to code or the wiki
+* Development goals
+    * Code & features
+    * Wiki
