@@ -18,7 +18,7 @@ $LAI$ the leaf area index $(-)$.
 For the maximum storage, equations for several tree types, depending on leaf area index, were found by Von Hoyningen-Huene (1981). The equations that are implemented within LISEM are:  
 
 $S_{max}=0.935+0.498\ LAI-0.00575\ LAI^2$ (Crops)  
-$S_{max}=0.2331\ LAI$ (Pinus)  
+$S_{max}=0.2331\ LAI$                      (Pinus)  
 $S_{max}=0.3165\ LAI$ (Douglas)  
 $S_{max}=1.46\ LAI^{0.56\ }$ (Olive)  
 $S_{max}=0.0918\ LAI^{1.04}$ (Eucalypt)  
