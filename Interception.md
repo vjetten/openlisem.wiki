@@ -1,3 +1,5 @@
+# Interception
+
 At the start of any rain-driven event, the majority of the available precipitation is intercepted by surfaces other than the soil (Linsley et al., 1982). Interception of rainfall can be calculated for vegetation, buildings and raindrums. Evaporation, which can take place from these surfaces, is not modelled within LISEM because of two reasons. First, the event-based nature of the model allows for the assumption that slow processes, such as evaporation, can be neglected. Evapotranspiration is furthermore minimal during the rainfall events that are typically modelled in LISEM, since cloud cover is generally high during these events. Interception is thus modelled as a fixed storage that takes from the precipitation before that reaches the soil layer. Rainfall that is not intercepted reaches the soil with the same intensity as the rainfall. While this is not the case in reality, trough fall intensities are only known for few tree types.  Actual canopy interception is given by (Aston, 1979).
 
 $$I_c = S_{max}\ (1-e^{-k\frac{P_{cum}}{S_{max}}})$$
@@ -27,4 +29,6 @@ $S_{max}=0.1713\ LAI$ (Bracken)
 $S_{max}=0.59\ LAI^{0.88}$ (Clumped Grass)  
 
 Interception by roofs and raindrums is also modelled. The fraction of the rainfall that hits an area covered by these types of surfaces is stored and does not reach the soil surface. When the maximum raindrum or roof storage is reached, any extra rainfall hits the soil surface.
+
+# Storage
 
