@@ -28,4 +28,8 @@ Earlier versions of OpenLISEM could only use a LDD map to route water through th
 * The directions for overland flow are restricted to 9 possible values.
 * The discharge of a cell always fully flows into the single next connected cell
 
+<p align="center">
+  <img width="594" height="345" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/LDD_1Dflow.png">
+</p>
+
 These assumptions can lead to unrealistic behavior in certain situations. Diagonal flow travels greater distances than horizontal or vertical flow. Furthermore, the catchment size can cause enormous amounts of water to be routed to a single cell. With large catchments, or small cells, this causes overland runoff water heights that would in reality spread out of multiple cells. Due to this, the discharge values become much higher than is realistic. Since the soil surface area beneath the flow is also smaller, infiltration is generally lower than would be realistic. This can have an impact on especially erosion values, since the total transport capacity of overland flow does not relate linearly to water height.
