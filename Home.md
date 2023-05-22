@@ -20,7 +20,7 @@ Emphasis is put on detail: characteristic about the model is the capacity to han
 
 ![Input data which is modelled on a sub-gridcell](https://github.com/vjetten/openlisem/blob/main_C/docs/imgs/surface%20fractions.png)
 
-**DISCLAIMER**
+**DISCLAIMER**  
 _No warranties, expressed or implied, are made that the computer programs described in
 this publication are free from errors or are consistent with any particular standard of
 programming language, or that they will meet a user's requirement for any particular
