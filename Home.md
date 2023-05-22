@@ -21,9 +21,9 @@ Emphasis is put on detail: characteristic about the model is the capacity to han
 
 ## Contents of this wiki
 This wiki is setup in three major sections:
-1. Theory : here all background theories which are used in the model are explained in detail.
-1. Using OpenLISEM : explanation to using OpenLISEM and creating a input dataset is given here.
-1. Contributing to OpenLISEM : here you can find information about how to contribute, planned development and known bugs
+1. [Theory](https://github.com/vjetten/openlisem/wiki/Theory) : here all background theories which are used in the model are explained in detail.
+1. [Using OpenLISEM] : explanation to using OpenLISEM and creating a input dataset is given here.
+1. [Contributing to OpenLISEM] : here you can find information about how to contribute, planned development and known bugs
 
 
 **DISCLAIMER**  
