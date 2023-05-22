@@ -28,7 +28,3 @@ this publication are free from errors or are consistent with any particular stan
 programming language, or that they will meet a user's requirement for any particular
 application._
 
-
-<p align="center">
-  <img width="460" height="300" src="https://github.com/vjetten/openlisem/blob/main_C/docs/imgs/surface%20fractions.png">
-</p>
