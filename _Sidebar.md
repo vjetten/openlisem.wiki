@@ -3,7 +3,7 @@
 * [Hydrology](https://github.com/vjetten/openlisem/wiki/Hydrology)
   * [Precipitation](https://github.com/vjetten/openlisem/wiki/Precipitation)
   * [Interception & Storage](https://github.com/vjetten/openlisem/wiki/Interception)
-  * Infiltration
+  * [Infiltration](https://github.com/vjetten/openlisem/wiki/Infiltration)
   * Crusting and compaction
   * Evaporation and Transpiration
   * Ground water flow
