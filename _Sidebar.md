@@ -2,7 +2,7 @@
 ## [1. Theory](https://github.com/vjetten/openlisem/wiki/Theory)
 * [Hydrology](https://github.com/vjetten/openlisem/wiki/Hydrology)
   * [Precipitation](https://github.com/vjetten/openlisem/wiki/Precipitation)
-  * Interception
+  * [Interception](https://github.com/vjetten/openlisem/wiki/Interception)
   * Infiltration
   * Crusting and compaction
   * Evaporation and Transpiration
