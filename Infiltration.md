@@ -39,6 +39,11 @@ $f_{pot}$ the potential infiltration rate $(m\ s^{-1})$
 
 This method can be applied for both a 1 layer or 2 layer system. Beneath these layers, an open or closed boundary can be chosen.
 
+### Effective $K_s$ in multilayered infiltration
+
+When the soil is modelled as a two layer system, the effective $K_s$ has to be calculated based on the depth of the wetting front and the $K_s$ of respectively the first and second soil layer. This is done by calculating the harmonic mean over the wetting front depth, as proposed by [the GSSHA model](https://www.gsshawiki.com/Infiltration:Multi-layer_Green_and_Ampt).
+
+
 ### $\psi$ estimates
 
 The value of $\psi$, described as the capillary pressure at the wetting front (Rawls 1983), has to be found emperically. If no accurate data for a specific location is available, the value can be estimate based on soil texture of $K_s$. In OpenLISEM a fit through the emperical data of Rawls et al. 1983 is used to estimate $\psi$ based on the give $K_s$:  
