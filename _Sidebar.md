@@ -1,2 +1,29 @@
 ### [Home](https://github.com/vjetten/openlisem/wiki)
-## Theory
+## 1. Theory
+* Hydrology
+  * Precipitation
+  * Interception
+  * Infiltration
+  * Crusting and compaction
+  * Evaporation and Transpiration
+  * Ground water flow
+  * Surface flow
+  * Steady state flow
+* Sediment
+  * Splash
+  * Erosion - flow detachment
+  * Settling Velocity
+  *Sediment Transport
+  * Diffusion
+* Pesticide transport
+* Numerical
+  * Flow
+    * Dynamic wave 2D
+    * Kinematic wave 1D
+    * Sediment
+    * Pesticides	
+## 2. Using OpenLISEM
+* Application
+  * Input
+  * Output
+* Running OpenLISEM
