@@ -11,6 +11,6 @@ The cells width and length are corrected for the slope of the local topography. 
 
 $$\delta H = R \cdot \frac{Surface\ length}{cellsize}$$
 
-
+Snowmelt can be modelled in an identical way, with the snowmelt intensity replacing the rainfall intensity. LISEM does not automatically model snow fall, based on surface temperature. If the user requires to keep track of the depth of the accumulated snow layer, this can be manually done and snowmelt can afterwards be used as input into LISEM.
 
 
