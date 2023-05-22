@@ -8,6 +8,7 @@
   * Evaporation and Transpiration
   * Ground water flow
   * Surface flow
+    * [1D kinematic wave](https://github.com/vjetten/openlisem/wiki/Flow:-1D-kinematic-wave)
   * Steady state flow
 * Sediment
   * Splash
