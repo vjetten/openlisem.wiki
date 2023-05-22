@@ -15,7 +15,7 @@
   * Settling Velocity
   *Sediment Transport
   * Diffusion
-* Pesticide transport
+* [Pesticide transport](https://github.com/vjetten/openlisem/wiki/Pesticides)
 * Numerical
   * Flow
     * Dynamic wave 2D
