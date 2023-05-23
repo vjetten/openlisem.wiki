@@ -33,8 +33,8 @@ $co_{veg}$ the extra soil cohesion due to vegetation $(kPa)$
 
 ## EUROSEM detachment efficiency
 
-$$\gamma = 0.79 \cdot e^{-0.85\ co}$$
+$$\gamma = min{\left(1.0,\ 0.79 \cdot e^{-0.85\ co}\right)}$$
 
 ## MMF detachment efficiency
 
-$$\gamma = \frac{1.0}{2.0\ co}$$
+$$\gamma = min{\left(1.0,\ \frac{1.0}{2.0\ co}\right)}$$
