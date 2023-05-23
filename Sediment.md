@@ -1,10 +1,13 @@
+For sediment transport and erosion there are three main processes: detachment, deposition and transport. Sediment detachment can occur either by [splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment) by raindrops or throughfall, or by [flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion) from surface runoff. If [sediment is transported](https://github.com/vjetten/openlisem/wiki/Sediment-transport) or deposition occurs depends on the transport capicity of the flow and the concentration of suspended sediment in the runoff water.
+
+
+
 The main processes in the sediment part of the model are:  
-* [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
-* [Flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion)
+
 * [Settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity)
 * Deposition
 * [Sediment diffusion](https://github.com/vjetten/openlisem/wiki/Diffusion)
-* [Total Load](https://github.com/vjetten/openlisem/wiki/Sediment-transport)
+
     * One and Two layer Sediment transport
     * Bed load
     * Suspended load
