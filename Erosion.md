@@ -1,4 +1,4 @@
-Detachment and deposition are based on the [transport capacity](), detachment efficiency and [settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) for the median grain diameter. The deposition rate is proportional to the settling velocity. 
+Detachment and deposition are based on the [transport capacity](https://github.com/vjetten/openlisem/wiki/Transport-capacity), detachment efficiency and [settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) for the median grain diameter. The deposition rate is proportional to the settling velocity. 
 
 $$dep=\ \ w_s\ B\ C$$  
 
