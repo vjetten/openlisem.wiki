@@ -15,7 +15,7 @@
   * [Erosion - flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion)  
   * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity)
   * Sediment Transport
-  * Diffusion
+  * [Diffusion](https://github.com/vjetten/openlisem/wiki/Diffusion)
 * [Pesticide transport](https://github.com/vjetten/openlisem/wiki/Pesticides)
 * Numerical
   * Flow
