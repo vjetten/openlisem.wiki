@@ -13,11 +13,13 @@
     * Channel flow and flooding
 * [Sediment](https://github.com/vjetten/openlisem/wiki/Sediment)
   * [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
-  * [Flow detachment & deposition](https://github.com/vjetten/openlisem/wiki/Detachment-&-Deposition)  
+  * [Flow detachment & deposition](https://github.com/vjetten/openlisem/wiki/Detachment-&-Deposition)
+  * Overland transport
+  * Channels and flooding
+      * [Diffusion](https://github.com/vjetten/openlisem/wiki/Diffusion)
   * [Transport capacity](https://github.com/vjetten/openlisem/wiki/Transport-capacity)
   * [Sediment Transport](https://github.com/vjetten/openlisem/wiki/Sediment-transport)
-  * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity)
-  * [Diffusion](https://github.com/vjetten/openlisem/wiki/Diffusion)
+  * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity)  
 * [Pesticide transport](https://github.com/vjetten/openlisem/wiki/Pesticides)
 * Numerical
   * Flow
