@@ -42,3 +42,6 @@ $co$ the soil cohesion $(kPa)$
 $co_{veg}$ the extra soil cohesion due to vegetation $(kPa)$  
 
 The equations by Govers where originally meant to describe rill erosion. As such, all erosion within OpenLISEM either is part of splash detachment or flow detachment in the form of rills. For the simulation of intense rainfall events, which is usually the case, sheet erosion has an insignificant magnitude when compared to rill erosion (Herweg, 1996).
+
+
+==ADD SECTION ABOUT EUROSEM DETACHMENT EQUATION==
