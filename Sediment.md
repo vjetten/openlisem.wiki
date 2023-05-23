@@ -3,8 +3,8 @@ The main processes in the sediment part of the model are:
 * [Flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion)
 * [Settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity)
 * Deposition
-* One and Two layer Sediment transport
 * [Sediment diffusion](https://github.com/vjetten/openlisem/wiki/Diffusion)
-* Total Load
+* [Total Load](https://github.com/vjetten/openlisem/wiki/Sediment-transport)
+    * One and Two layer Sediment transport
     * Bed load
     * Suspended load
