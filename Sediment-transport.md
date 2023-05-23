@@ -1,13 +1,3 @@
-Sediment transport in OpenLISEM consist of multiple components, with various methods to calculate and solve the flow and transport of sediment.
-
-* Overland suspended sediment transport
-    * Govers
-    * Hairsine and Rose
-* [Sediment transport in channels](https://github.com/vjetten/openlisem/wiki/Two-Layer-sediment-transport)
-    * Van Rijn
-    * Engelund and Hansen
-    * Bedload transport
-
 ## Sediment flow equations  
 Transport of sediment takes place when water with a sediment concentration is transported. To model sediment flow in the 1 dimensional kinematic wave, a simple flow advection scheme is used.
 
