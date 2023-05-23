@@ -17,9 +17,9 @@
   * [Overland transport](https://github.com/vjetten/openlisem/wiki/Overland-sediment-transport-capacity)
   * Channels and flooding
       * [Diffusion](https://github.com/vjetten/openlisem/wiki/Diffusion)
-  * [Transport capacity](https://github.com/vjetten/openlisem/wiki/Transport-capacity)
-  * [Sediment Transport](https://github.com/vjetten/openlisem/wiki/Sediment-transport)
-  * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity)  
+  * [Transport capacity](https://github.com/vjetten/openlisem/wiki/Transport-capacity)  
+  * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) 
+  * [Sediment Transport Equations](https://github.com/vjetten/openlisem/wiki/Sediment-transport) 
 * [Pesticide transport](https://github.com/vjetten/openlisem/wiki/Pesticides)
 * Numerical
   * Flow
