@@ -3,7 +3,7 @@ Sediment transport in OpenLISEM consist of multiple components, with various met
 * Overland suspended sediment transport
     * Govers
     * Hairsine and Rose
-* Sediment transport in channels
+* [Sediment transport in channels](https://github.com/vjetten/openlisem/wiki/Two-Layer-sediment-transport)
     * Van Rijn
     * Engelund and Hansen
     * Bedload transport
