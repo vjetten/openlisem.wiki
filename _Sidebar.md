@@ -21,7 +21,7 @@
   * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) 
   * [Sediment Transport Equations](https://github.com/vjetten/openlisem/wiki/Sediment-transport) 
 * [Pesticide transport](https://github.com/vjetten/openlisem/wiki/Pesticides)
-* Numerical
+* [Numerical](https://github.com/vjetten/openlisem/wiki/Numerical-implementation)
   * Flow
     * Dynamic wave 2D
     * Kinematic wave 1D
