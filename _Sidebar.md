@@ -14,6 +14,7 @@
 * [Sediment](https://github.com/vjetten/openlisem/wiki/Sediment)
   * [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
   * [Flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion)  
+  * [Transport capacity](https://github.com/vjetten/openlisem/wiki/Transport-capacity)
   * [Sediment Transport](https://github.com/vjetten/openlisem/wiki/Sediment-transport)
   * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity)
   * [Diffusion](https://github.com/vjetten/openlisem/wiki/Diffusion)
