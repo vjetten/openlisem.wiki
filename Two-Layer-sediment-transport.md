@@ -1,6 +1,7 @@
 ===INSERT FIGURE TWO LAYER===
 
 ===The bed load equations===
+link to [transport capacity bed load](https://github.com/vjetten/openlisem/wiki/Bed-load-transport-capacity)
 
 A first bed load sediment transport layer is modelled right above the soil layer. This depth of this layer depends both on depth averaged flow velocity and flow depth. Above this layer, fully suspended sediment transport takes place troughout the rest of the water depth. The definition of the bed load layer is not generally agreed upon. Most definitions however agree that the sediment concentration within the layer shuold be high enough to make grain-grain interactions important when compared the grain-fluid interactions. The transport in this layer takes the form of rolling, sliding and saltating (Bagnold, 1956). Transport capacity for these layers are differently dependent on flow velocity and depth. The bed and suspended layers show more different behaviour. The settling velocity of sediment plays, for example, and important role in suspended sediment, while this is not the case for bed load. Diffusions of sediment furthermore only exists within the suspended sediment layer. The detachment and deposition process for a 2 layer sediment system is modelled in the same way as for overland flow. 
 
