@@ -1,19 +1,4 @@
-For total sediment load in overland flow and simple channel flow within OpenLISEM, the transport capacity equation by Govers (1990) is used. This equation was empirically derived from measurements, and is dependent on stream power. Hessel & Jetten (2007) applied 8 different transport capacity equations to a small catchment in the Chinese Loess plateau. This extensive test showed that the transport capacity of Govers (1990) performed best due to its small sensitivity to slope and grain size.
-
-$$T=\rho_s\ c\ \left(\omega\ -\ \omega_{cr}\right)^d$$  
-with  
-$\omega$ the stream power $(m\ s^{-1})$  
-$\omega_{cr}$ the critical stream power $(m\ s^{-1})$$  
-$\rho_s$ is the density of the sediment material $(kg\ m^{-3})$  
-and  
-
-$$c={\frac{{(D}_{50}+\ 5)}{0.32}}^{-0.6}$$  
-
-$$d={\frac{{(D}_{50}+\ 5)}{300}}^{0.25}$$
-  
-with  
-$D_{50}$ the median grain diameter $(m)$  
-Detachment and deposition are based on the [settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) for the median grain diameter. The deposition rate is proportional to this settling velocity. 
+Detachment and deposition are based on the [transport capacity](), detachment efficiency and [settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) for the median grain diameter. The deposition rate is proportional to the settling velocity. 
 
 $$dep=\ \ w_s\ B\ C$$  
 
@@ -33,7 +18,7 @@ with
 $det$ the detachment rate $(kg\ m^{-2}s^{-1})$  
 $\gamma$ the erosion efficiency coefficient $(-)$  
 
-The erosion efficiency coefficient is based on soil cohesion and root strength, which provides extra soil cohesion, and is calculated based on equations by Rauws & Govers (1988).
+The erosion efficiency coefficient is based on soil cohesion and root strength, which provides extra soil cohesion. OpenLISEM provides three different equations to calculate detachment efficieny. The first is based on Rauws & Govers (1988).
 
 $$\gamma=min{\left(1.0,\ \frac{1}{0.89+0.56\left(co+co_{veg}\right)}\right)}$$  
 
