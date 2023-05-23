@@ -66,5 +66,5 @@ $S_c$ the suspended sediment concentration in the runoff $(kg\ m^{-3})$.
 
 
 <p align="center">
-  <img width="1280" height="720" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/conceptual_model_pesticides.png">
+  <img width="640" height="360" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/conceptual_model_pesticides.png">
 </p>
