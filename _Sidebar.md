@@ -9,7 +9,8 @@
   * Ground water flow
   * [Flow processes](https://github.com/vjetten/openlisem/wiki/Overland-flow)
     * [1D kinematic wave](https://github.com/vjetten/openlisem/wiki/Flow:-1D-kinematic-wave)
-  * Steady state flow
+    * 2D dynamic wave
+    * Channel flow and flooding
 * [Sediment](https://github.com/vjetten/openlisem/wiki/Sediment)
   * [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
   * [Erosion - flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion)  
