@@ -21,16 +21,14 @@ $D_{50}$ the median grain diameter $(m)$
 
 ## Hairsine and Rose
 
-$$T = D_{50} setvel \cdot 0.013/grav * 1.650 * (U*S-0.004)/h$$
+$$T = \frac{D_{50}}{w_s} \cdot \frac{0.013}{g} \cdot 1.650 \cdot \frac{U\ S-0.004}{h}$$
 
 with  
-d50 the median grain size  
-setvel the [settling velocity]()  
-grav the gravitational force  
-U the flow velocity  
-S the slope  
-h the water height  
-
-==THE EQUATION BY HAIRSINE AND ROSE===
+$D_{50}$ the median grain diameter $(m)$   
+$w_s$ the [settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-velocity) (terminal velocity of the particle) $(m\ s^{-1})$  
+$g$ the gravitational force  
+$U$ the flow velocity $(m s^{-1})$  
+$S$ the slope of the surface $(-)$   
+$h$ the water height $(m)$   
 
 
