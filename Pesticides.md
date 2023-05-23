@@ -20,7 +20,9 @@ The transport of dissolved pesticides is described conceptually by different mod
 * The sorbed  concentration in the soil matrix in the mixing layer $(C_{ms}, mg kg^{−1})$
 * The sorbed concentration in the suspended sediment in the runoff water $(C_{rs}, mg kg^{−1})$
 
-Together with the mass or load in each control volume the concentrations can also be expressed as a flux. Pesticides are transported both by fluxes of water and sediment as well as by chemical transport from the mixing zone   (Havis et al., 1992; B. A. Joyce et al., 2008). The water related pesticide fluxes are (1) infiltration through the mixing layer to deeper soil and (2) dissolved phase overland runoff, for sediments there is (3) erosion and deposition which can remove or add PP pesticide to the mixing layer and (4) suspended sediment flow which transports the pesticides sorbed to sediment particles, downstream. The chemical transport consists of (5) the adsorption and desorption processes between dissolved and sorbed pesticides within the mixing layer , as well as (6) transfer of pesticides by diffusion, convection and turbulent mixing between the mixing layer and the runoff water (B. A. Joyce et al., 2008). The thickness of the mixing layer  is defined as the depth of interaction between the soil and turbulent overland flow (Havis et al., 1992).   The exact physical and chemical processes in the mixing layer are highly complex and it is simplified as a finite, steady and completely mixed reactor (Havis et al., 1992; Shao et al., 2021). Contrary to the conceptualization of Havis et al. (1992) we do not include dissolved pesticide concentrations in the precipitation but assume that this is neglectable. Figure 1 shows the conceptualization of this model with the governing processes, which is described with the following equations. For the concentration in runoff water:
+Together with the mass or load in each control volume the concentrations can also be expressed as a flux. Pesticides are transported both by fluxes of water and sediment as well as by chemical transport from the mixing zone (Havis et al., 1992; B. A. Joyce et al., 2008). The water related pesticide fluxes are (1) infiltration through the mixing layer to deeper soil and (2) dissolved phase overland runoff, for sediments there is (3) erosion and deposition which can remove or add PP pesticide to the mixing layer and (4) suspended sediment flow which transports the pesticides sorbed to sediment particles, downstream. The chemical transport consists of (5) the adsorption and desorption processes between dissolved and sorbed pesticides within the mixing layer , as well as (6) transfer of pesticides by diffusion, convection and turbulent mixing between the mixing layer and the runoff water (B. A. Joyce et al., 2008). The thickness of the mixing layer  is defined as the depth of interaction between the soil and turbulent overland flow (Havis et al., 1992).   The exact physical and chemical processes in the mixing layer are highly complex and it is simplified as a finite, steady and completely mixed reactor (Havis et al., 1992; Shao et al., 2021). Contrary to the conceptualization of Havis et al. (1992) we do not include dissolved pesticide concentrations in the precipitation but assume that this is neglectable. The figure below shows the conceptualization of this model with the governing processes, which is described with the following equations. 
+
+For the concentration in runoff water:
 
 $$\frac{\delta C_{rw}Q}{\delta x}\cdot\frac{\delta C_{rw}A}{\delta t}=\frac{\left(K_{film}\cdot\left(C_{mw}-C_{rw}\right)-q_{inf}\cdot C_{rw}\right)}{z_w}$$
 
@@ -33,7 +35,7 @@ $t$ is time $\left(sec\right)$
 $K_{film}$ the transfer rate of the mixing layer $\left(m\ {sec}^{-1}\right)$  
 $C_{mw}$ the dissolved concentration of pesticides in the mixing layer $(mg\ m^{-3})$  
 $q_{inf}$ the infiltration rate $\left(m\ {sec}^{-1}\right)$  
-z_w the water height $(m)$.
+$z_w$ the water height $(m)$.
 
 For the dissolved concentration in the mixing layer: 
 
@@ -61,3 +63,8 @@ $$\frac{\delta C_{rs} Q_s}{\delta x} \cdot S_c \frac{\delta C_{rs} A}{\delta t}=
 
 with 
 $S_c$ the suspended sediment concentration in the runoff $(kg\ m^{-3})$.
+
+
+<p align="center">
+  <img width="1280" height="720" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/conceptual_model_pesticides.png">
+</p>
