@@ -1,4 +1,3 @@
-While the Govers transport capacity was derived from data for overland flow, the channels within OpenLISEM can also use these equations. For larger catchments, the channels do however no longer classify as overland flow, and the empirical relation does not describe the channel sediment transport capacity well. Diffusion of sediment in overland flow is furthermore assumed to be insignificant because of the small water height compared to cell sizes. Within channels or flooded areas, the water height can however be high enough to allow for substantial diffusion of sediment. In order to overcome these problems, a 2 layer sediment transport model was added for the channels and flood water.  
 
 ===INSERT FIGURE TWO LAYER===
 
