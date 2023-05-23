@@ -18,7 +18,11 @@ with
 $det$ the detachment rate $(kg\ m^{-2}s^{-1})$  
 $\gamma$ the erosion efficiency coefficient $(-)$  
 
-The erosion efficiency coefficient is based on soil cohesion and root strength, which provides extra soil cohesion. OpenLISEM provides three different equations to calculate detachment efficieny. The first is based on Rauws & Govers (1988).
+The erosion efficiency coefficient is based on soil cohesion and root strength, which provides extra soil cohesion. OpenLISEM provides three different equations to calculate detachment efficiency: Rauws & Govers (1988), the equation from the EUROSEM model and the last the equation by Morgan Morgan and Finney.
+
+***
+
+## Govers detachment efficiency
 
 $$\gamma=min{\left(1.0,\ \frac{1}{0.89+0.56\left(co+co_{veg}\right)}\right)}$$  
 
@@ -28,5 +32,7 @@ $co_{veg}$ the extra soil cohesion due to vegetation $(kPa)$
 
 The equations by Govers where originally meant to describe rill erosion. As such, all erosion within OpenLISEM either is part of splash detachment or flow detachment in the form of rills. For the simulation of intense rainfall events, which is usually the case, sheet erosion has an insignificant magnitude when compared to rill erosion (Herweg, 1996).
 
+## EUROSEM detachment efficiency
 
-==ADD SECTION ABOUT EUROSEM DETACHMENT EQUATION==
+
+## MMF detachment efficiency
