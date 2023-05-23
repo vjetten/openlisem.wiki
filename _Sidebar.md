@@ -26,6 +26,7 @@
 ## 2. Using OpenLISEM
 * Application
   * [Input](https://github.com/vjetten/openlisem/wiki/Input)
+    * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
   * Output
 * Running OpenLISEM
 
