@@ -1,7 +1,8 @@
 ### [Home](https://github.com/vjetten/openlisem/wiki)
 
-## 1. Using OpenLISEM
+## 1. Introduction to OpenLISEM
 * [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
+* [History & Development](https://github.com/vjetten/openlisem/wiki/History)
 * Application
   * [Input](https://github.com/vjetten/openlisem/wiki/Input)
     * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
