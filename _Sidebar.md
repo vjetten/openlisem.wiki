@@ -1,5 +1,13 @@
 ### [Home](https://github.com/vjetten/openlisem/wiki)
-## [1. Theory](https://github.com/vjetten/openlisem/wiki/Theory)
+
+## 1. Using OpenLISEM
+* Application
+  * [Input](https://github.com/vjetten/openlisem/wiki/Input)
+    * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
+  * Output
+* Running OpenLISEM
+
+## [2. Theory](https://github.com/vjetten/openlisem/wiki/Theory)
 * [Hydrology](https://github.com/vjetten/openlisem/wiki/Hydrology)
   * [Precipitation](https://github.com/vjetten/openlisem/wiki/Precipitation)
   * [Interception & Storage](https://github.com/vjetten/openlisem/wiki/Interception)
@@ -27,12 +35,6 @@
     * Kinematic wave 1D
     * Sediment
   * Pesticides	
-## 2. Using OpenLISEM
-* Application
-  * [Input](https://github.com/vjetten/openlisem/wiki/Input)
-    * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
-  * Output
-* Running OpenLISEM
 
 ## 3. Contributing to OpenLISEM
 * Reporting a bug
