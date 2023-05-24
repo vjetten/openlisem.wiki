@@ -1,15 +1,37 @@
 # Contents
 ## [Input](https://github.com/vjetten/openlisem/wiki/Input)
-1. Topography related maps
-2. Rainfall and snowmelt maps
-3. Surface cover maps
-4. Soil surface maps
-5. Infiltration related maps
-6. Erosion/deposition related maps
-7. Channel maps
-8. Tile drainage maps
+1. [Input options](https://github.com/vjetten/openlisem/wiki/Input-options)
+    * Database folders
+    * Simulation times
+1. Output options
+1. General process options
+    * Overland flow
+    * Erosion Processes
+    * Channels/Rivers
+    * Infrastructure
+    * Pesticides
+1. Meteorological input
+    * Rainfall
+    * Evapotranspiration
+    * Snowmelt
+1. Catchment & topography
+1. Interception processes
+1. Infiltration
+    * Impermeable
+    * 2 layer
+    * Compacted areas
+    * Crusts
+    * Swatre
+1. Surface flow
+    * Flooding
+    * 2D flow settings
+1. Erosion
+    * Splash detachment
+    * Flow detachment
+    * Conservation measures
+1. Calibration
+1. Pesticides
 
-    * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
 ## Output
 ## Running OpenLISEM
 ## Install & Compile
