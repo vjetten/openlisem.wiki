@@ -12,7 +12,7 @@ The main features of OpenLISEM are:
 * Erosion (splash and flow detachment)
 * Sediment transport
 
-This wiki is designed as a guide for using OpenLISEM. For a first look see the quick start. In the manual detailed information is provided to setup the input for a model run. The [theory](https://github.com/vjetten/openlisem/wiki/Theory) section explains the background and concepts used in OpenLISEM. We aim to provide some tutorials to apply different functionalities of the model. OpenLISEM is an open source modelling project, you can also [contribute]()!
+This wiki is designed as a guide for using OpenLISEM. For a first look see the [quick start](https://github.com/vjetten/openlisem/wiki/getting-started). In the manual detailed information is provided to setup the input for a model run. The [theory](https://github.com/vjetten/openlisem/wiki/Theory) section explains the background and concepts used in OpenLISEM. We aim to provide some tutorials to apply different functionalities of the model. OpenLISEM is an open source modelling project, you can also [contribute]()!
 
 ## OpenLISEM design  
 OpenLISEM will run with practically any dataset it is given, which is however not a guarantee for good results. The user is assumed to be familiar with the physical meaning of the input maps, and unrealistic combinations of input values will therefore not be detected, but used as presented.
