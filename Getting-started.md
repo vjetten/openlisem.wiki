@@ -77,6 +77,10 @@ Download the latest release from [OpenLISEM](https://github.com/vjetten/openlise
 
 ## The user interface
 
+The OpenLISEM interface has 3 pages:  
+Page 1: has the main categories for running the model. On the left side are the INPUT definitions and options, to the right the OUTPUT definitions and options.  
+Page 2: a tree structure that shows the names of all input maps. You can click on each name and change names to your own names, but it is far more convenient to use default names and make sure that different scenarios are stored in different folders.  
+Page 3: Model results interface that shows summarized data, hydrographs and spatial output while running.  
 
 The main interface of the software shows the model settings.
 
