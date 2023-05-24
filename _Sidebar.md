@@ -1,6 +1,7 @@
 ### [Home](https://github.com/vjetten/openlisem/wiki)
 
 ## 1. Using OpenLISEM
+* [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
 * Application
   * [Input](https://github.com/vjetten/openlisem/wiki/Input)
     * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
