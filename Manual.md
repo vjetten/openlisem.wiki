@@ -33,4 +33,3 @@
 
 # Output
 # Running OpenLISEM
-# Install & Compile
