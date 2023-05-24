@@ -4,10 +4,6 @@
 * [History & Development](https://github.com/vjetten/openlisem/wiki/History)
 ### [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
 ### Manual
-  * [Input](https://github.com/vjetten/openlisem/wiki/Input)
-    * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
-  * Output
-* Running OpenLISEM
 
 # [2. Theory](https://github.com/vjetten/openlisem/wiki/Theory)
 ### [Hydrology](https://github.com/vjetten/openlisem/wiki/Hydrology)
