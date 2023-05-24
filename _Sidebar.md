@@ -1,16 +1,15 @@
-## [Home](https://github.com/vjetten/openlisem/wiki)
-
-## 1. [Using OpenLISEM](https://github.com/vjetten/openlisem/wiki/Introduction)
-* [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
+# [Home](https://github.com/vjetten/openlisem/wiki)
 * [History & Development](https://github.com/vjetten/openlisem/wiki/History)
-* Application
+# 1. [Using OpenLISEM](https://github.com/vjetten/openlisem/wiki/Introduction)
+## [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
+## Manual
   * [Input](https://github.com/vjetten/openlisem/wiki/Input)
     * [Options](https://github.com/vjetten/openlisem/wiki/Input-options)
   * Output
 * Running OpenLISEM
 
-## [2. Theory](https://github.com/vjetten/openlisem/wiki/Theory)
-* [Hydrology](https://github.com/vjetten/openlisem/wiki/Hydrology)
+# [2. Theory](https://github.com/vjetten/openlisem/wiki/Theory)
+## [Hydrology](https://github.com/vjetten/openlisem/wiki/Hydrology)
   * [Precipitation](https://github.com/vjetten/openlisem/wiki/Precipitation)
   * [Interception & Storage](https://github.com/vjetten/openlisem/wiki/Interception)
   * [Infiltration](https://github.com/vjetten/openlisem/wiki/Infiltration)
@@ -21,7 +20,7 @@
     * [1D kinematic wave](https://github.com/vjetten/openlisem/wiki/Flow:-1D-kinematic-wave)
     * 2D dynamic wave
     * Channel flow and flooding
-* [Sediment](https://github.com/vjetten/openlisem/wiki/Sediment)
+## [Sediment](https://github.com/vjetten/openlisem/wiki/Sediment)
   * [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
   * [Flow detachment & deposition](https://github.com/vjetten/openlisem/wiki/Detachment-&-Deposition)
   * [Overland transport](https://github.com/vjetten/openlisem/wiki/Overland-sediment-transport-capacity)
@@ -30,15 +29,15 @@
       * [Two Layer sediment transport](https://github.com/vjetten/openlisem/wiki/Two-Layer-sediment-transport)
   * [Settling Velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) 
   * [Sediment Transport Equations](https://github.com/vjetten/openlisem/wiki/Sediment-transport) 
-* [Pesticide transport](https://github.com/vjetten/openlisem/wiki/Pesticides)
-* [Numerical](https://github.com/vjetten/openlisem/wiki/Numerical-implementation)
+## [Pesticide transport](https://github.com/vjetten/openlisem/wiki/Pesticides)
+## [Numerical](https://github.com/vjetten/openlisem/wiki/Numerical-implementation)
   * Flow
     * Dynamic wave 2D
     * Kinematic wave 1D
     * Sediment
   * Pesticides	
 
-## 3. Contributing to OpenLISEM
+# 3. Contributing to OpenLISEM
 * Reporting a bug
 * Contributing to code or the wiki
 * Development goals
