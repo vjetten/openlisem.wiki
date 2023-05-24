@@ -1,9 +1,9 @@
 # Contents of the quick start
 
-* [Setup & Installation]()
-* [The user interface]()
-* [Required input}()
-* [Output & results]()
+* [Setup & Installation](https://github.com/vjetten/openlisem/wiki/Getting-started#setup--installation)
+* [The user interface](https://github.com/vjetten/openlisem/wiki/Getting-started#the-user-interface)
+* [Required input](https://github.com/vjetten/openlisem/wiki/Getting-started#required-input)
+* [Output & results](https://github.com/vjetten/openlisem/wiki/Getting-started#output--results)
 
 A more extensive guide to using OpenLISEM, and detailed explanation of all parts of the model can be found in the [manual](). Throughout the quick start we link to sections of the manual were applicable.
 
