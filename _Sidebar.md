@@ -1,4 +1,4 @@
-### [Home](https://github.com/vjetten/openlisem/wiki)
+## [Home](https://github.com/vjetten/openlisem/wiki)
 
 ## 1. Introduction to OpenLISEM
 * [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
