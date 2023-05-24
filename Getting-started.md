@@ -9,7 +9,9 @@ Over the years the LISEM model has been continuously developed. And it is applie
 
 Between 2001 and 2011 more processes where included in the model. These were: crusting of the soil surface, snowmelt, nutrients, gullies, surface roughness dynamics and pesticide dynamics. Not all of these features were fully developed and only some of these still remain in the current OpenLISEM.
 
-Between 2011 and 2012 LISEM was transfered to OpenLISEM! The model became open source and was completely redesigned in C++.
+Between 2011 and 2012 LISEM was transfered to OpenLISEM! The model became open source and was completely redesigned in C++. In the following years OpenLISEM was further developed by adding 2D flood modelling, during the UNHabitat project in Kampale Uganda, this was based on the FULLSWOF code by Delestre et. al (2009). In 2015 and 2016, also runoff and sediment dynamics were modelled in 2D in stead of the traditional 1D kinematic wave solution, this work was doen by Bastian vd Bout. This improvements finally resulted in the LISEMHAZARD branch which was further developed to the [Lisem Integrated Spatial Earth Modeller](https://lisemmodel.com) (LISEM). From 2021 onwards a continuous mode was added to the OpenLISEM model, including evapotranspiration and groundwater flow, this was developed for the India CWC project.
+
+One of the latest developments, which is still under construction, is the addition of dissolved and particulate pesticide dynamics in OpenLISEM (2023).
 
 
 
