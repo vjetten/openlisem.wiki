@@ -1,5 +1,16 @@
+# Contents of the quick start
+
+* [Setup & Installation]()
+* [The user interface]()
+* [Required input}()
+* [Output & results]()
+
+A more extensive guide to using OpenLISEM, and detailed explanation of all parts of the model can be found in the [manual](). Throughout the quick start we link to sections of the manual were applicable.
+
+## Setup & Installation
 
 
+## The user interface
 
 
 The main interface of the software shows the model settings.
@@ -21,3 +32,7 @@ When viewing soil loss, a spatially-distributed balance between erosion and depo
 For specified points in the simulation, such as channel outlets or bridges, a discharge curve (hydrograph) can be viewed during the simulation. 
 
 ==image 5==
+
+## Required input
+
+## Output & results
