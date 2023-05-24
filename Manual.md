@@ -1,5 +1,4 @@
-# Contents
-## [Input](https://github.com/vjetten/openlisem/wiki/Input)
+# [Input](https://github.com/vjetten/openlisem/wiki/Input)
 1. [Input options](https://github.com/vjetten/openlisem/wiki/Input-options)
     * Database folders
     * Simulation times
@@ -32,6 +31,6 @@
 1. Calibration
 1. Pesticides
 
-## Output
-## Running OpenLISEM
-## Install & Compile
+# Output
+# Running OpenLISEM
+# Install & Compile
