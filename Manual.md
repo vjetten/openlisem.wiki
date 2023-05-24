@@ -1,7 +1,7 @@
 # [Input](https://github.com/vjetten/openlisem/wiki/Input)
 1. [Input options](https://github.com/vjetten/openlisem/wiki/Input-options)
-    * Database folders
-    * Simulation times
+    * [Database folders](https://github.com/vjetten/openlisem/wiki/Input-options#database-folders)
+    * [Simulation times](https://github.com/vjetten/openlisem/wiki/Input-options#simulation-times)
 1. Output options
 1. General process options
     * Overland flow
