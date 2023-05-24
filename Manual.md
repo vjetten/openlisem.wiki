@@ -3,6 +3,9 @@
     * [Database folders](https://github.com/vjetten/openlisem/wiki/Input-options#database-folders)
     * [Simulation times](https://github.com/vjetten/openlisem/wiki/Input-options#simulation-times)
 1. Output options
+    * Catchment and outlet totals
+    * Units and format
+    * Maps and mapseries
 1. General process options
     * Overland flow
     * Erosion Processes
