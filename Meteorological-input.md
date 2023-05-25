@@ -6,16 +6,16 @@ Meteorological data is given in a separate folder. Default name is 'rain'. The d
 There are two ways rainfall data can be supplied:
 •	Rainfall gauging stations. Values are given in mm/h and the time interval should hourly or shorter. LISEM will work with larger time intervals (daily, weekly) but the results will be nonsense. Using rain gauges needs a map ID.map with areas to which the rain gauge corresponds, using non-zero consecutive integer numbers (characters not allowed). Number 1 corresponds to the first gauge in the rainfall file, number 2 to the second The rain gauge data is given as:
 
-> # some header, rainfall source
-> 4
-> time
-> gauge 1
-> gauge 2
-> gauge 3
-> 100:0230   20.0  4.3  17.2
-> 100:0240   10.0  14.3  7.2
-> 100:0251   11.2  8.3  87.2
-> etc
+> **some header, rainfall source**
+> 4  
+> time  
+> gauge 1  
+> gauge 2  
+> gauge 3  
+> 100:0230   20.0  4.3  17.2  
+> 100:0240   10.0  14.3  7.2  
+> 100:0251   11.2  8.3  87.2  
+> etc  
 
 •	Rainfall maps (PCRaster format). Values are given in mm/h and the map format and size must be exactly the same as all other maps in the database. The map ID.map is not used. The source can be satellite images or interpolated stations. The rainfall maps are stored in the rain folder and can have any name. If there are missing values in the model domain area, the model stops.
 The rainfall file with list of maps has the following format:
