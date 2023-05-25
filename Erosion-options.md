@@ -20,7 +20,7 @@ The equations describe non-linear relations between rainfall intensity I $(mm\ h
 
 For settling velocity [📖 ](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) the default choice is a combination of Stokes and Zanke, the alternative is an equation by Zhiyao et al 2008.
 
-**Detachment efficiency**  [📖 ](https://github.com/vjetten/openlisem/wiki/Detachment-&-Deposition)
+**Detachment efficiency**  [📖 ](https://github.com/vjetten/openlisem/wiki/Detachment-&-Deposition)  
 The equation used to calculate the detachment by water flow can be set for both overland flow and channel flow. Detachment efficiency is a value from 0 - 1 multiplied with the detachment rate (depends on soil cohesion in kPa). 0 gives no flow detachment, 1 gives max flow detachment. openLISEM is very sensitive to the efficiency. Generally, equation 1 gives the most detachment and equation 2 the lowest detachment.
 
 > 📝 a negative cohesion value in `coh.map` or `chancoh.map` gives zero detachment (useful for concrete channels for instance), but deposition and transport are allowed.
