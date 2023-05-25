@@ -14,18 +14,12 @@
 1. [Meteorological input](https://github.com/vjetten/openlisem/wiki/Meteorological-input)
     * [Rainfall](https://github.com/vjetten/openlisem/wiki/Meteorological-input#rainfall-data)
     * [Evapotranspiration](https://github.com/vjetten/openlisem/wiki/Meteorological-input#evapotranspiration-data)
-    * Snowmelt
 1. Catchment & topography
 1. [Interception processes](https://github.com/vjetten/openlisem/wiki/Interception-options)
 1. [Infiltration](https://github.com/vjetten/openlisem/wiki/Infiltration-options)
-    * Impermeable
-    * 2 layer
-    * Compacted areas
-    * Crusts
     * Swatre
-1. Surface flow
-    * Flooding
-    * 2D flow settings
+1. [Surface flow](https://github.com/vjetten/openlisem/wiki/Surface-flow-options)
+    * [2D flow settings](https://github.com/vjetten/openlisem/wiki/Surface-flow-options#2d-dynamic-wave-parameters)
 1. Erosion
     * Splash detachment
     * Flow detachment
