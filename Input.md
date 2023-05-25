@@ -11,9 +11,9 @@
     * [Erosion Processes](https://github.com/vjetten/openlisem/wiki/General-process-options#erosion-processes)
     * [Channels/Rivers](https://github.com/vjetten/openlisem/wiki/General-process-options#channels--rivers)
     * [Infrastructure](https://github.com/vjetten/openlisem/wiki/General-process-options#infrastructure)
-1. Meteorological input
-    * Rainfall
-    * Evapotranspiration
+1. [Meteorological input](https://github.com/vjetten/openlisem/wiki/Meteorological-input)
+    * [Rainfall](https://github.com/vjetten/openlisem/wiki/Meteorological-input#rainfall-data)
+    * [Evapotranspiration](https://github.com/vjetten/openlisem/wiki/Meteorological-input#evapotranspiration-data)
     * Snowmelt
 1. Catchment & topography
 1. Interception processes
