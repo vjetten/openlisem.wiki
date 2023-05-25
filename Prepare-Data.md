@@ -1,22 +1,17 @@
-OpenLISEM needs a minimum of 24 maps depending on the input options selected in the interface such as
-special surfaces, sediment modelling, and 2-layer sediment transport.
+Within this section, the preparation for all input data categories will be described. Furthermore, all
+options that need to be set will be described. OpenLISEM needs a minimum of 24 maps depending on the input options selected in the interface such as special surfaces, sediment modelling, and 2-layer sediment transport in channels.
 In theory these maps can be derived from 5 base sources:
-1. Rainfall
-1. Topography
-1. Land use/cover
-1. Soil type
-1. Infrastructure  
+1. [Rainfall]()
+1. [Topography]()
+1. [Land use/cover]()
+1. [Soil type]()
+1. [Infrastructure]()  
 
 Most sources of data such as remote sensing, and public databases in both vector and raster form, can
-be transformed to usable input for the OpenLISEM model. The usage of the [PCRaster GIS](), which is helpful
-with this process, will be described later. In this section all input maps, and their required formats will be
-described.
-The spatial input data for OpenLISEM can be structured as follows:  
-1. Topography related maps
-2. Rainfall and snowmelt maps
-3. Surface cover maps
-4. Soil surface maps
-5. Infiltration related maps
-6. Erosion/deposition related maps
-7. Channel maps
-8. Tile drainage maps
+be transformed to usable input for the OpenLISEM model. In this section all input maps, and their required formats will be
+described. The figure below show the data structure and how input and data sources are related.
+
+<p align="center">
+  <img width="695" height="473" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/data_structure.png">
+</p>
+
