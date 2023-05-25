@@ -20,13 +20,17 @@ variable. When `-–lddin` is specified, only a single catchment may end at the 
 ## Channel LDD
 To create a channel LDD, a channel mask is needed. This can be created with three methods: Digitizing, Stream order and flow accumulation.  Digitizing can be done with a vector GIS package. After the channel route is traced, this path can be converted to raster format.  
 To create a mask by minimum stream order, use the following code:
+
 > `streamorder.map = streamorder(ldd.map)`  
+
 The resulting stream order map indicates for each cell, how many confluences have, at least, preceded the current cell within all branches. The first cell in a local drainage direction link thus always has a stream order of 1. An example of a streamorder map and a derived channel mask are given in the figure below.
 
 == figure streamorder ===
 
 Another method of creating a channel mask is by using accumulated flux. To create a mask by accumulated flux, use the following code:
+
 > `accuflux.map = accuflux(ldd.map,1)`
+
 This map represents the water volume that passes through a cell, when 1 mm of rainfall falls on every cell, and all water is routed through the local drainage direction. To obtain a channel mask set an appropriate threshold. This threshold should result in a channel map comparable to the
 real route. This can be checked with aerial photographs. An example of an accumulated flux map and a derived channel mask are given below.
 
@@ -35,6 +39,7 @@ real route. This can be checked with aerial photographs. An example of an accumu
 === figure accuflux ===
 
 To create a channel local drainage direction, the obtained mask must be in the correct format. All non-channel cells should contain a missing value indicator, and the channel cells should contain a 1. To do this use the following code:
+
 > `chanmask.map = scalar(if(chanmask.map,1.0))`
 
 Then use the lddcreate function on the masked DEM:
