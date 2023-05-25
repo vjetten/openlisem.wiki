@@ -5,7 +5,7 @@ Here all input options and variables are described in combination with a guide t
 OpenLISEM can produce a lot of output, some guidance on interpretation is given here.
 # Running OpenLISEM
 The model can be used in different modes, these are explained here.
-# Preparing Data
+# [Preparing Data](https://github.com/vjetten/openlisem/wiki/Prepare-Data)
 A main task to run OpenLISEM is the preparation of the input data! The input data can be made with any GIS program, here we explain a workflow based on PCRaster. Besides that some possible datasources are given.
 # Common problems
 This is a list of common problems encountered while using OpenLISEM, with solutions!
