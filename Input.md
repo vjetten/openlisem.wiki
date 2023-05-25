@@ -20,9 +20,9 @@
     * Swatre
 1. [Surface flow](https://github.com/vjetten/openlisem/wiki/Surface-flow-options)
     * [2D flow settings](https://github.com/vjetten/openlisem/wiki/Surface-flow-options#2d-dynamic-wave-parameters)
-1. Erosion
-    * Splash detachment
-    * Flow detachment
-    * Conservation measures
+1. [Erosion](https://github.com/vjetten/openlisem/wiki/Erosion-options)
+    * [Splash detachment](https://github.com/vjetten/openlisem/wiki/Erosion-options#splash-detachment--)
+    * [Flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion-options#flow-detachment-and-transport)
+    * [Conservation measures](https://github.com/vjetten/openlisem/wiki/Erosion-options#conservation-measures)
 1. Calibration
 1. Pesticides
