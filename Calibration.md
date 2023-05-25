@@ -4,7 +4,7 @@
 
 Calibration factors are directly multiplied with the input maps to provide quick and dirty calibration options. A value of 1.0 means that all input maps are used as they are. The value is a multiplication factor, larger than 1 increases the map value, smaller than 1 decreases the map value. More detailed calibration can be done by adjusting the input dataset, some more information is given in [Running OpenLISEM]()
 
-> ❗ This has different effects on the simulation: 
+ ❗ The calibration factors have different effects on the simulation: 
  
 * Ksat slope and channel: saturated hydraulic conductivity, increase (> 1.0) means more infiltration, less runoff. 
 * Theta: initial moisture content, increase (> 1.0) means a wetter soil and less infiltration, more runoff. 
