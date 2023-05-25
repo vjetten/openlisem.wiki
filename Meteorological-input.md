@@ -14,9 +14,9 @@ Values are given in $mm\ h^{-1}$ and the time interval should be hourly or short
 > gauge 1  
 > gauge 2  
 > gauge 3  
-> 100:0230   20.0  4.3  17.2  
-> 100:0240   10.0  14.3  7.2  
-> 100:0251   11.2  8.3  87.2  
+> 100:0230&emsp;   20.0&emsp;  4.3&emsp;&nbsp;  17.2  
+> 100:0240&emsp;   10.0&emsp;  14.3&emsp;  7.2  
+> 100:0251&emsp;   11.2&emsp;  8.3&emsp;&nbsp;  87.2  
 > etc  
 
 2. Rainfall maps (PCRaster format).  
@@ -27,9 +27,9 @@ The rainfall file with list of maps has the following format:
 > 2  
 > time  
 > maps  
-> 100:0180   rainfall1.map  
-> 100:0210   rainfall2.map  
-> 100:0240   rainfall3.map  
+> 100:0180&emsp;   rainfall1.map  
+> 100:0210&emsp;   rainfall2.map  
+> 100:0240&emsp;   rainfall3.map  
 > etc  
 
 ## Evapotranspiration data
