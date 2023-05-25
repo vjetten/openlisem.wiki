@@ -14,16 +14,19 @@ The equations describe non-linear relations between rainfall intensity I $(mm\ h
 
 **Splash equation** : In openLisem aggregate stability is the median drop size to halve an aggregate (Lowe test): higher stability means less detachment. In Eurosem Aggregate stability is the opposite: it is the sediment delivery in $(g J^{-1})$. Higher values mean more detachment!
 
-## Flow detachment
+## Flow detachment and transport [📖 ](https://github.com/vjetten/openlisem/wiki/Detachment-&-Deposition)
+
+For settling velocity [📖 ](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) the default choice is a combination of Stokes and Zanke, the alternative is an equation by Zhiyao et al 2008.
+
 **Soil strength parameters**  
 Detachment efficiency is a value from 0 - 1 multiplied with the detachment rate (depends on soil cohesion in kPa). 0 gives no flow detachment, 1 gives max flow detachment. openLISEM is very sensitive to the efficiency. Generally, equation 1 gives the most detachment and equation 2 the lowest detachment.
 1.	Y = 1.0/(0.89+0.56*Cohesion) (original LISEM model, for silty loams)
 2.	Y = 0.79*exp(-0.85*Cohesion) (EUROSEM model)
 3.	Y = 1.0/(2.0*Cohesion) (Morgan, Morgan and Finney model)
 
-> 📝 a negative cohesion value in coh.map or chancoh.map gives zero detachment (useful for concrete channels for instance), but deposition and transport are allowed.
+> 📝 a negative cohesion value in `coh.map` or `chancoh.map` gives zero detachment (useful for concrete channels for instance), but deposition and transport are allowed.
 
-For [settling velocity](https://github.com/vjetten/openlisem/wiki/Settling-Velocity) the default choice is a combination of Stokes and Zanke.
+
 
 **Two phase sediment transport**
 Sediment  simulated in two layers: suspended and bedload. Transport capacities can be different for each layer, see below. The water depth is divided into a bedload layer depth and a suspended layer depth. Suspended transport is based on the D50 (median) value of the grainsize distribution, bedload on the upper D90 (upper 90% grainsize). Detachment and deposition are reported as the sum of the two.
