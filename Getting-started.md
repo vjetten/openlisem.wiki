@@ -7,9 +7,9 @@
 
 A more extensive guide to using OpenLISEM, and detailed explanation of all parts of the model can be found in the [manual](). Throughout the quick start we link to sections of the manual were applicable. 
 
-**NOTE: this quick start works for windows systems, for linux systems users are referred to the manual**
-
 ## Setup & Installation
+
+**NOTE: this setup works for windows systems, for linux systems users are referred to the manual**
 
 To use OpenLISEM, the model has to be installed on your system, and some other software is required for a full use of the model. The OpenLISEM model is available as an executable program for Windows (64-bit), and can be [compiled]() both under Windows and Linux systems. The OpenLISEM model uses the PCRaster GIS environment for input and output maps. To work with this PCRaster and user interface, Nutshell, is available. The easiest way to use PCRaster is by installing it through a conda environment on your system. Besides this minimal installation, a dedicated GIS program is usefull for database preparation, for example the opensource [QGIS](https://qgis.org/en/site/).
 
