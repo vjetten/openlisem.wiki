@@ -17,7 +17,7 @@
     * Snowmelt
 1. Catchment & topography
 1. [Interception processes](https://github.com/vjetten/openlisem/wiki/Interception-options)
-1. Infiltration
+1. [Infiltration](https://github.com/vjetten/openlisem/wiki/Infiltration-options)
     * Impermeable
     * 2 layer
     * Compacted areas
