@@ -20,3 +20,38 @@ The spatial input data for OpenLISEM can be structured as follows:
 6. Erosion/deposition related maps
 7. Channel maps
 8. Tile drainage maps
+
+# Content
+1. [Input options](https://github.com/vjetten/openlisem/wiki/Input-options)
+    * [Database folders](https://github.com/vjetten/openlisem/wiki/Input-options#database-folders)
+    * [Simulation times](https://github.com/vjetten/openlisem/wiki/Input-options#simulation-times)
+1. [Output options](https://github.com/vjetten/openlisem/wiki/Output-options)
+    * [Catchment and outlet totals](https://github.com/vjetten/openlisem/wiki/Output-options#catchment-and-outlet-totals)
+    * [Units and format](https://github.com/vjetten/openlisem/wiki/Output-options#units-and-format)
+    * [Maps and mapseries](https://github.com/vjetten/openlisem/wiki/Output-options#maps-and-mapseries)
+1. [General process options](https://github.com/vjetten/openlisem/wiki/General-process-options)
+    * [Overland flow](https://github.com/vjetten/openlisem/wiki/General-process-options#overland-flow)
+    * [Erosion Processes](https://github.com/vjetten/openlisem/wiki/General-process-options#erosion-processes)
+    * [Channels/Rivers](https://github.com/vjetten/openlisem/wiki/General-process-options#channels--rivers)
+    * [Infrastructure](https://github.com/vjetten/openlisem/wiki/General-process-options#infrastructure)
+1. Meteorological input
+    * Rainfall
+    * Evapotranspiration
+    * Snowmelt
+1. Catchment & topography
+1. Interception processes
+1. Infiltration
+    * Impermeable
+    * 2 layer
+    * Compacted areas
+    * Crusts
+    * Swatre
+1. Surface flow
+    * Flooding
+    * 2D flow settings
+1. Erosion
+    * Splash detachment
+    * Flow detachment
+    * Conservation measures
+1. Calibration
+1. Pesticides
