@@ -6,12 +6,11 @@
     * [Catchment and outlet totals](https://github.com/vjetten/openlisem/wiki/Output-options#catchment-and-outlet-totals)
     * [Units and format](https://github.com/vjetten/openlisem/wiki/Output-options#units-and-format)
     * [Maps and mapseries](https://github.com/vjetten/openlisem/wiki/Output-options#maps-and-mapseries)
-1. General process options
-    * Overland flow
-    * Erosion Processes
-    * Channels/Rivers
-    * Infrastructure
-    * Pesticides
+1. [General process options](https://github.com/vjetten/openlisem/wiki/General-process-options)
+    * [Overland flow](https://github.com/vjetten/openlisem/wiki/General-process-options#overland-flow)
+    * [Erosion Processes](https://github.com/vjetten/openlisem/wiki/General-process-options#erosion-processes)
+    * [Channels/Rivers](https://github.com/vjetten/openlisem/wiki/General-process-options#channels--rivers)
+    * [Infrastructure](https://github.com/vjetten/openlisem/wiki/General-process-options#infrastructure)
 1. Meteorological input
     * Rainfall
     * Evapotranspiration
