@@ -2,7 +2,7 @@
 
 The erosion options are divided in splash detachment and flow detachment and transport, and conservation measures.
 
-## [Splash detachment](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
+## Splash detachment [📚 ](https://github.com/vjetten/openlisem/wiki/Splash-detachment)
 
 **Rainfall kinetic energy**
 The equations describe non-linear relations between rainfall intensity I $(mm\ h^{-1})$ and kinetic energy $(J\ mm^{-1})$:  
