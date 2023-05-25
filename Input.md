@@ -25,4 +25,4 @@
     * [Flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion-options#flow-detachment-and-transport)
     * [Conservation measures](https://github.com/vjetten/openlisem/wiki/Erosion-options#conservation-measures)
 1. [Calibration](https://github.com/vjetten/openlisem/wiki/Calibration)
-1. Pesticides
+1. [Pesticides](https://github.com/vjetten/openlisem/wiki/Pesticide-input)
