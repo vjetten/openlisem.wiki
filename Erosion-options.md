@@ -25,7 +25,7 @@ The equation used to calculate the detachment by water flow can be set for both 
 
 > 📝 a negative cohesion value in `coh.map` or `chancoh.map` gives zero detachment (useful for concrete channels for instance), but deposition and transport are allowed.
 
-**Suspended sediment transport**  [📖 - overland](https://github.com/vjetten/openlisem/wiki/Overland-sediment-transport-capacity) and [📖 - channels](https://github.com/vjetten/openlisem/wiki/Channel-&-Flooded-sediment-transport)
+**Suspended sediment transport**  [📖 - overland](https://github.com/vjetten/openlisem/wiki/Overland-sediment-transport-capacity) and [📖 - channels](https://github.com/vjetten/openlisem/wiki/Channel-&-Flooded-sediment-transport)  
 For overland flow the default is Govers, which after tests shows to be valid for a wide range of textures and flow regimes. In channel flow the water depth is larger and Van Rijn's equation may be more suitable.
 
 **Include bedload transport - channels**
