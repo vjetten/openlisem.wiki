@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="588" height="385" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/surface%20fractions.png">
+  <img width="588" height="385" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/input_meteo_options.png">
 </p>
 
 Meteorological data is given in a separate folder. Default name is 'rain'. The data is given per time interval which is indicated by "ddd:mmmm", Julian day number (1-366) followed by the minute in the day (0-1440) (note that 0 = 1440 = midnight).   
