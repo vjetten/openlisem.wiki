@@ -73,7 +73,7 @@ This should again show the help syntax. PCRaster and NutShell are now ready for 
 
 ### 4. Download and install OpenLISEM
 
-Download the latest release from [OpenLISEM](https://github.com/vjetten/openlisem/releases/tag/openLisem). Unzip the files in your programs folder. Find the Lisem.exe in the folder and open the application. This is the basic setup of OpenLISEM, and your system is now ready to start using the model!
+Download the latest release from [OpenLISEM](https://github.com/vjetten/openlisem/releases/). Unzip the files in your programs folder. Find the Lisem.exe in the folder and open the application. This is the basic setup of OpenLISEM, and your system is now ready to start using the model!
 
 ## The user interface
 
