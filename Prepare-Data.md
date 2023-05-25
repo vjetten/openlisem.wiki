@@ -2,7 +2,7 @@ Within this section, the preparation for all input data categories will be descr
 options that need to be set will be described. OpenLISEM needs a minimum of 24 maps depending on the input options selected in the interface such as special surfaces, sediment modelling, and 2-layer sediment transport in channels.
 In theory these maps can be derived from 5 base sources:
 1. [Rainfall]()
-1. [Topography](https://github.com/vjetten/openlisem/wiki/Prepareing-Topography)
+1. [Topography](https://github.com/vjetten/openlisem/wiki/Preparing-Topography)
 1. [Land use/cover]()
 1. [Soil type]()
 1. [Infrastructure]()  
