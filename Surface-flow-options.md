@@ -20,7 +20,7 @@ A simulation can be started with an initial water level: supply a map called `wh
 `buffers.map` is a map added to the DEM, **works only for 2D flow**. Positive values (in meters) are gridcells added to the DEM (creating dikes), negative values are values that are subtracted from the DEM (creating depressions).   
 
 ## Flow Barriers between cells
-Barriers up to a given height (m) to disconnect flow between cells (only for 2D flow). The barriers are assumed to be on the cell boundary and have no physical thickness, only a height. Cells can be disconnected in the 4 directions NESW. This needs `flowbarrier.map` with codes 0 (no barrier), and 1, 2, 3 ... n. The numbers correspond to the text file `flowbarriers.txt` where the height of the barriers are given. 
+Barriers up to a given height (m) to disconnect flow between cells **(only for 2D flow)**. The barriers are assumed to be on the cell boundary and have no physical thickness, only a height. Cells can be disconnected in the 4 directions NESW. This needs `flowbarrier.map` with codes 0 (no barrier), and 1, 2, 3 ... n. The numbers correspond to the text file `flowbarriers.txt` where the height of the barriers are given. 
 
 ## 2D dynamic wave parameters
 The SD Shallow Water Overland Flow (SWOF) equations are a semi-implicite finite volume solution, using progressively smaller timesteps to solve the St. Venant flood equations, using a Riemann Solver and a Flux Limiter. Fluxes and states can be estimated at the cell boundaries or from the cell centers.
