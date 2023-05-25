@@ -1,4 +1,3 @@
-=== update image ===
 
 <p align="center">
   <img width="586" height="374" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/input_general_options.png">
