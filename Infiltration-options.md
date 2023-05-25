@@ -5,7 +5,7 @@
 **Infiltration equations**:  
 * No infiltration = catchment is impermeable
 * SWATRE = 1D finite difference multilayer scheme for soil water balance based on the SWATRE model (Richards equations, multilayer Darcy equation solution), needs complex database setup. Can be used for detailed simulations in agricultural areas.
-* Green and Ampt = 1 or 2 layer infiltration based on a simplified solution for the Darcy equation (no iteration)
+* [Green and Ampt](https://github.com/vjetten/openlisem/wiki/Infiltration#green--ampt) = 1 or 2 layer infiltration based on a simplified solution for the Darcy equation (no iteration)
 * Smith and Parlange = 1 or 2 layer infiltration based on a simplified exponential solution of the Darcy equation
 
 ## Impermeable 
