@@ -16,7 +16,7 @@
     * [Evapotranspiration](https://github.com/vjetten/openlisem/wiki/Meteorological-input#evapotranspiration-data)
     * Snowmelt
 1. Catchment & topography
-1. Interception processes
+1. [Interception processes](https://github.com/vjetten/openlisem/wiki/Interception-options)
 1. Infiltration
     * Impermeable
     * 2 layer
