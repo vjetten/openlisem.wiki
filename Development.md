@@ -1,3 +1,15 @@
+## Vision
+
+Land surface processes influence human populations throughout the globe in a variety of ways. Every-day processes such as infiltration, runoff and erosion can have enormous impact on human lives. The quality of drinking water in villages depends on the transport of pesticides in nearby farmland. Sediment budgets in large catchment influence biodiversity in rivers and lakes downstream. Erosion in mountainous regions influences food security for cities. On the other hand, extreme weather events frequently drive hazardous land surface processes such as (flash) flooding. Here, human lives are directly at danger due to exposure of populated areas to inundation. All of these processes are part of a complex whole that is
+the dynamic earth surface system.
+
+Humanity is inescapably bound to the struggle with the dynamic earth surface system on planet earth. We cannot escape the fact that the system is dynamic, and as long as we live on the earth’s surface, we must adapt to how it changes. Furthermore, we must realize and fight the dangerous influence we have in shaping the earth. To increase our capability of taking these challenges, tools are required to **understand, analyze and predict** the behavior of land surface processes, both small and extreme. Understanding can help to stop dangerous processes, such as land degradation. Analysis can inform us about our role in influencing land surface process, and teach us how to better use our resources and live
+in a dynamic system. Predictive power can allow us to avoid exposure to hazardous land surface processes.
+
+A fundamental way of development has great benefits in the predictive power of a model. When processes are described at their visible level, they will always behave as expected, limiting insight. When, instead, processes are not described directly, but instead described by the underlying
+fundamental processes, the model is able to predict wider ranges of possible behavior. Furthermore, the model might show apparent behavior which was unexpected from the typical observations. Finally, we envision this model to be used by all and developed by all, allowing for greater societal
+benefit. This vision influences the way in which OpenLISEM is available for use. The development and knowledge behind OpenLISEM is publicly available and Open-Source. Furthermore, usage of the model is free.
+
 ## Development
 The openLISEM model is under continuous development. The model has been developed in c++ combined with the qt UI libraries and the PCRaster Python libraries. The source code is openly available under GNU license, and development is a public process. While the model has undergone extensive testing, it is a large project and bugs and small errors are likely to be present in the code. Any of these can be reported online, or a solution can be presented to the source code directly.
 
