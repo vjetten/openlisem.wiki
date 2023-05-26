@@ -44,6 +44,7 @@ On pages that are not finished a 🚧 message is placed to indicate further impr
 - [ ] add additional information in 'Theory/Numerical' based on documentation14/15
 - [ ] add links to different section using the 🔣 & 🔨 & 📖 icons
 - [ ] add description of continuous mode and groundwater flow in all sections.
+- [ ] add a list of studies which use openLISEM, see documentation14/15
 - [ ] ...
 
  
