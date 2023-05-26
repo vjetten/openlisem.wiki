@@ -6,8 +6,7 @@ The sections below describe the preparation by using PCRaster, and give suggesti
 1. [Rainfall](https://github.com/vjetten/openlisem/wiki/Prepare-Rainfall)
 1. [Catchment](https://github.com/vjetten/openlisem/wiki/Preparing-Topography)
 1. [Land use](https://github.com/vjetten/openlisem/wiki/Prepare-Land-Use)
-1. [Soil properties](https://github.com/vjetten/openlisem/wiki/Prepare-Soil-Properties)
-1. Infiltration
+1. [Soil properties & Infiltration](https://github.com/vjetten/openlisem/wiki/Prepare-Soil-Properties)
 1. Channels
 1. Infrastructure  
 
