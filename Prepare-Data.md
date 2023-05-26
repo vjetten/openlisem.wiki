@@ -1,6 +1,6 @@
 Within this section, the preparation for all input data categories will be described. OpenLISEM needs a minimum of 24 maps depending on the input options selected in the interface such as special surfaces, sediment modelling, and 2-layer sediment transport in channels.
 These maps are divided in thh following categories in openLISEM:
-1. [Rainfall]()
+1. [Rainfall](https://github.com/vjetten/openlisem/wiki/Prepare-Rainfall)
 1. [Catchment](https://github.com/vjetten/openlisem/wiki/Preparing-Topography)
 1. [Land use]()
 1. [Surface]()
