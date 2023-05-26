@@ -13,7 +13,7 @@
 ### [Numerical](https://github.com/vjetten/openlisem/wiki/Numerical-implementation)
 
 
-# [3. Contributing to OpenLISEM]()
+# [3. Development & Contributing](https://github.com/vjetten/openlisem/wiki/Development)
 * Reporting a bug
 * Development goals
     * Code & features
