@@ -6,10 +6,10 @@ The sections below describe the preparation by using PCRaster, and give suggesti
 1. [Rainfall](https://github.com/vjetten/openlisem/wiki/Prepare-Rainfall)
 1. [Catchment](https://github.com/vjetten/openlisem/wiki/Preparing-Topography)
 1. [Land use](https://github.com/vjetten/openlisem/wiki/Prepare-Land-Use)
-1. Soil properties
+1. [Soil properties](https://github.com/vjetten/openlisem/wiki/Prepare-Soil-Properties)
 1. Infiltration
 1. Channels
-1. [Infrastructure]()  
+1. Infrastructure  
 
 Most sources of data such as remote sensing, and public databases in both vector and raster form, can
 be transformed to usable input for the OpenLISEM model. The figure below show the data structure and how input and data sources are related.
