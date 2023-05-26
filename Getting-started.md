@@ -69,7 +69,7 @@ To test if everything works:
 
 > pcrcalc
 
-This should again show the help syntax. PCRaster and NutShell are now ready for use!
+This should again show the help syntax. PCRaster and NutShell are now ready for use! An introduction to using PCRaster and Nutshell can be found [here](https://github.com/vjetten/openlisem/wiki/Introduction-PCRaster-&-Nutshell).
 
 ### 4. Download and install OpenLISEM
 
