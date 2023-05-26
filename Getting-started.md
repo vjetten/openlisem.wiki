@@ -127,7 +127,7 @@ For information about the preparation of all specific input maps and data we ref
 
 ## Output & results
 
-When running openLISEM, on the simulation tab, the real time values for many variables can be displayed over the catchment as well as at the outlet. The graph in the simulation tab will show the discharge, precipitation and if sediment dynamics are modeled also the suspended sediment load and concentration. These values are displayed for the outlet, but additional points can be added to the database which also will be monitored by OpenLISEM.
+When running openLISEM, on the simulation tab, the real time values for many variables can be displayed over the catchment as well as at the outlet. The graph in the simulation tab will show the discharge, precipitation and if sediment dynamics are modeled also the suspended sediment load and concentration. These values are displayed for the outlet, but additional points can be added to the database which also will be monitored by OpenLISEM. More information on output interpretation is available in the [manual]().
 
 <p align="center">
   <img width="682" height="384" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/Hydrograph_output.png">
