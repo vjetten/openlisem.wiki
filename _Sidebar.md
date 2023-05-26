@@ -1,6 +1,6 @@
 # [Home](https://github.com/vjetten/openlisem/wiki)
 
-# 1. [Using OpenLISEM](https://github.com/vjetten/openlisem/wiki/Introduction)
+# [1. Using OpenLISEM](https://github.com/vjetten/openlisem/wiki/Introduction)
 * [History & Development](https://github.com/vjetten/openlisem/wiki/History)
 ### [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
 ### [Manual](https://github.com/vjetten/openlisem/wiki/Manual)
@@ -13,9 +13,8 @@
 ### [Numerical](https://github.com/vjetten/openlisem/wiki/Numerical-implementation)
 
 
-# 3. Contributing to OpenLISEM
+# [3. Contributing to OpenLISEM]()
 * Reporting a bug
-* Contributing to code or the wiki
 * Development goals
     * Code & features
     * Wiki
