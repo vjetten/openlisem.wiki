@@ -1,6 +1,6 @@
 # Welcome to the OpenLISEM wiki
 
-> 🚧 This wiki is an initial version and many section still [need attention](https://github.com/vjetten/openlisem/wiki/Development)!
+> 🚧 This wiki is an initial version and many section still [needs attention](https://github.com/vjetten/openlisem/wiki/Development)!
 
 ***
 
