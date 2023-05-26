@@ -48,5 +48,27 @@ This is the main use of PCRaster and is executed by starting a command with [`pc
 
 >`pcrcalc new.map = channelwidth.map * 2`  
 
-This command will create a new map with value 2 time the input `channelwidth.map`. Many more extensive uses are [available](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/operations.html) including operations to produce all type of input maps for openLISEM, two important operations are: [`lddcreate()`](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/op_lddcreate.html) and [`lookupscalar()`](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/op_lookup.html). Below these two functions are explained in more detail.
+This command will create a new map with value 2 time the input `channelwidth.map`. Many more extensive uses are [available](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/operations.html) including operations to produce all type of input maps for openLISEM, two important operations are: [`lddcreate()`](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/op_lddcreate.html) and [`lookupscalar()`](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/op_lookup.html). `lddcreate()` is used to prepare the [catchment maps 🔨 ]().
+
+The `lookupscalar()` command is used to combine a base map of for example land use of soil type, with values of variables that are explained by this. To prepare the land use properties, a land use type unit map and a land use properties table are needed. Using the `lookup` command, a unit map can be used to read a table for an entire map:
+
+> `propertymap = --matrixtable lookupscalar(property.tbl, column, unit.map)`  
+
+with  
+* `--matrixtable` - a global option that allows the use of 2-dimentional tables.
+* `property.tbl` - 2D table of soil properties. Row represents land use type, Column represents variable.  
+* `column` - The column which is read from the table (determines the read property).  
+* `unit.map` - The soil type unit map.  
+
+An example of a `property.tbl` is given below:
+
+(note that the   file only    contains data, and not the text) | nr | Random    Roughness | Manning's    n | Plant   Height | Cover
+-- | -- | -- | -- | -- | --
+| - | - | cm | - | m | -
+| - | 0 | 1 | 2 | 3 | 4
+Densely Vegetated Farming | 1 | 1.0 | 0.03 | 1.0 | 0.8
+Eroded Agricultural Land | 2 | 0.7 | 0.03 | 0.5 | 0.5
+Flatland Intensive Farming | 3 | 1.0 | 0.03 | 1.0 | 0.8
+Grasslands | 4 | 0.5 | 0.10 | 0.2 | 1.0
+Grasslands and Open Wood | 5 | 0.5 | 0.10 | 0.2 | 1.0
 
