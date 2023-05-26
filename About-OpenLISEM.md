@@ -10,8 +10,23 @@ A fundamental way of development has great benefits in the predictive power of a
 fundamental processes, the model is able to predict wider ranges of possible behavior. Furthermore, the model might show apparent behavior which was unexpected from the typical observations. Finally, we envision this model to be used by all and developed by all, allowing for greater societal
 benefit. This vision influences the way in which OpenLISEM is available for use. The development and knowledge behind OpenLISEM is publicly available and Open-Source. Furthermore, usage of the model is free.
 
+## Maintainers:
+
+- Victor Jetten (@vjetten) : main author, editor and code maintenance.
+- Bastian van den Bout (@bastianvandenbout) : numerical 2D flow
+
 ## Development
 The openLISEM model is under continuous development. The model has been developed in c++ combined with the qt UI libraries and the PCRaster Python libraries. The source code is openly available under GNU license, and development is a public process. While the model has undergone extensive testing, it is a large project and bugs and small errors are likely to be present in the code. Any of these can be reported online, or a solution can be presented to the source code directly.
+
+openLISEM version 6.897 (2023/05/22) is created by Victor Jetten and Bastian van de Bout with:
+
+- MSYS2 with MingW64, Qt and CMake (https://www.msys2.org/,http://qt.nokia.com/,https://cmake.org/)
+- Qwt technical application widgets for Qt (http://qwt.sf.net)
+- Flood source code derived from fullSWOF2D (http://www.univ-orleans.fr/mapmo/soft/FullSWOF/)
+- Using openMP for parallel processing (https://www.openmp.org/)
+- Using GDAL for map handling (https://gdal.org/)
+- PCRaster lib map functions: (http://pcraster.geo.uu.nl/)
+
 
 ## Wiki development
 
