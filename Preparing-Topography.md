@@ -25,7 +25,9 @@ To create a mask by minimum stream order, use the following code:
 
 The resulting stream order map indicates for each cell, how many confluences have, at least, preceded the current cell within all branches. The first cell in a local drainage direction link thus always has a stream order of 1. An example of a streamorder map and a derived channel mask are given in the figure below.
 
-== figure streamorder ===
+<p align="center">
+  <img width="548" height="251" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/prepare_ldd_streamorder.png">
+</p>
 
 Another method of creating a channel mask is by using accumulated flux. To create a mask by accumulated flux, use the following code:
 
@@ -36,7 +38,9 @@ real route. This can be checked with aerial photographs. An example of an accumu
 
 > `chanmask.map = if(accuflux.map > x, 1)`
 
-=== figure accuflux ===
+<p align="center">
+  <img width="518" height="232" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/prepare_ldd_accuflux.png">
+</p>
 
 To create a channel local drainage direction, the obtained mask must be in the correct format. All non-channel cells should contain a missing value indicator, and the channel cells should contain a 1. To do this use the following code:
 
