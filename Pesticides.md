@@ -1,4 +1,4 @@
-** 🚧 The pesticide extension in OpenLISEM is under initial development, it is not yet fully integrated in the main code. And initial testing and publication are currently in progress. Currently the following features work:**
+ 🚧 **The pesticide extension in OpenLISEM is under initial development, it is not yet fully integrated in the main code. And initial testing and publication are currently in progress. Currently the following features work:**
 * **1D kinematic flow calculations of dissolved and particulate pesticide transport**  
 * **runfile based input of pesticide choices and options**  
 
