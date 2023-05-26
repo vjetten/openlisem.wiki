@@ -15,7 +15,7 @@ Note that the working folder of the explorer window and the command window are n
 The explorer window provides an easy method of displaying both regular PCRaster maps and time series of maps with Aguila. Double clicking any recognized map or timeseries of maps will automatically open this in Aguila. Timeseries of maps are furthermore displayed in blue, with only the first map of the timeserie visible within the explorer structure. When two files are selected, of which one is the digital elevation model, a single button press opens both maps in 3D drape style.
 The model editor shows a currently opened PCRaster script file. These script files can be run by the pcrcalc application by using the play, pause and stop buttons at the top of the model editor.
 
-**PCRaster command in Nutshell**
+**PCRaster commands in Nutshell**
 
 A PCRaster command can be executed in the the command window of NutShell. A command will be executed in the map directory the is selected above the command window. For preparation of openLISEM three command groups are important:
 * map format transformation
@@ -49,6 +49,8 @@ This is the main use of PCRaster and is executed by starting a command with [`pc
 >`pcrcalc new.map = channelwidth.map * 2`  
 
 This command will create a new map with value 2 time the input `channelwidth.map`. Many more extensive uses are [available](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/operations.html) including operations to produce all type of input maps for openLISEM, two important operations are: [`lddcreate()`](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/op_lddcreate.html) and [`lookupscalar()`](https://pcraster.geo.uu.nl/pcraster/4.4.0/documentation/pcraster_manual/sphinx/op_lookup.html). `lddcreate()` is used to prepare the [catchment maps 🔨 ](https://github.com/vjetten/openlisem/wiki/Preparing-Topography#the-ldd-map).
+
+### lookup
 
 The `lookupscalar()` command is used to combine a base map of for example land use of soil type, with values of variables that are explained by this. To prepare the land use properties, a land use type unit map and a land use properties table are needed. Using the `lookup` command, a unit map can be used to read a table for an entire map:
 
