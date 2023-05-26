@@ -18,7 +18,7 @@ benefit. This vision influences the way in which OpenLISEM is available for use.
 ## Development
 The openLISEM model is under continuous development. The model has been developed in c++ combined with the qt UI libraries and the PCRaster Python libraries. The source code is openly available under GNU license, and development is a public process. While the model has undergone extensive testing, it is a large project and bugs and small errors are likely to be present in the code. Any of these can be reported online, or a solution can be presented to the source code directly.
 
-openLISEM version 6.897 (2023/05/22) is created by Victor Jetten and Bastian van de Bout with:
+openLISEM version 6.897 (2023/05/22) is created with:
 
 - MSYS2 with MingW64, Qt and CMake (https://www.msys2.org/,http://qt.nokia.com/,https://cmake.org/)
 - Qwt technical application widgets for Qt (http://qwt.sf.net)
