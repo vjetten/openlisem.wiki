@@ -2,8 +2,7 @@ Within this section, the preparation for all input data categories will be descr
 These maps are divided in thh following categories in openLISEM:
 1. [Rainfall](https://github.com/vjetten/openlisem/wiki/Prepare-Rainfall)
 1. [Catchment](https://github.com/vjetten/openlisem/wiki/Preparing-Topography)
-1. [Land use](https://github.com/vjetten/openlisem/wiki/Prepare-Land-Use)
-1. [Surface]()
+1. [Land use & Surface](https://github.com/vjetten/openlisem/wiki/Prepare-Land-Use)
 1. Infiltration
 1. Channels
 1. [Buildings & Roads]()
