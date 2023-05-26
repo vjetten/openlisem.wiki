@@ -116,16 +116,14 @@ Besides options about functionality, many options about technical parts of the m
 
 The raster format causes openLISEM to need a large data set. For instance a river channel is characterized by its network, shape, width, depth, bed slope, resistance, strength and infiltration rate or stationary baseflow (8 maps). Do not be scared by this!
 
-For information about the preparation of all specific input maps and data we refer to the manual. There we discuss the preparation of the following input data:
+For information about the preparation of all specific input maps and data we refer to the [manual](https://github.com/vjetten/openlisem/wiki/Manual). There we discuss the preparation of the following input data:
 
-1. Topography related maps
-2. Rainfall and snowmelt maps
-3. Surface cover maps
-4. Soil surface maps
-5. Infiltration related maps
-6. Erosion/deposition related maps
-7. Channel maps
-8. Tile drainage maps
+1. Rainfall [🔨 ](https://github.com/vjetten/openlisem/wiki/Prepare-Rainfall) [🔣 ](https://github.com/vjetten/openlisem/wiki/Meteorological-input)
+1. Catchment [🔨](https://github.com/vjetten/openlisem/wiki/Preparing-Topography)
+1. Land use [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Land-Use)
+1. Soil properties & Infiltration [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Soil-Properties)
+1. Channels [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Channels) [🔣 }(https://github.com/vjetten/openlisem/wiki/General-process-options#channels--rivers)
+1. Infrastructure [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Infrastructure) [🔣 ](https://github.com/vjetten/openlisem/wiki/General-process-options#infrastructure) 
 
 ## Output & results
 
