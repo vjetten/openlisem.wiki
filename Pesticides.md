@@ -1,4 +1,4 @@
- 🚧 **The pesticide extension in OpenLISEM is under initial development, it is not yet fully integrated in the main code. 
+ 🚧 **The pesticide extension in OpenLISEM is under initial development, it is not yet fully integrated in the main code.**
 
 ***
 The image below shows the conceptual model of pesticide transport which is used in OpenLISEM. More information on this module will follow soon.
