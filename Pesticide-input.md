@@ -7,7 +7,6 @@
 * **full integration with other OpenLISEM options like channels, buildings etc.**  
 * **fully functional user interface**  
 
-***
 
 ***
 
