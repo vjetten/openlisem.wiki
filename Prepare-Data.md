@@ -1,6 +1,6 @@
 Within this section, the preparation for all input data categories will be described. OpenLISEM needs a minimum of 24 maps depending on the input options selected in the interface such as special surfaces, sediment modelling, and 2-layer sediment transport in channels. The input maps can be made with any GIS program. Since openLISEM is integrated with PCRaster, we suggest the use of this GIS to prepare maps.
 
-### [Introduction PCRaster & Nutshell]
+### [Introduction PCRaster & Nutshell](https://github.com/vjetten/openlisem/wiki/Introduction-PCRaster-&-Nutshell)
 
 The sections below describe the preparation by using PCRaster, and give suggestions for data sources etc.
 1. [Rainfall](https://github.com/vjetten/openlisem/wiki/Prepare-Rainfall)
