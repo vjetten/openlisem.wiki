@@ -14,6 +14,6 @@
 
 
 # [3. About OpenLISEM](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM)
-* [Vision](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM)
-* [Development](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM)
-* [Wiki development](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM)
+* [Vision](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM#vision)
+* [Development](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM#development)
+* [Wiki development](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM#wiki-development)
