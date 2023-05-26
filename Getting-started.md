@@ -122,7 +122,7 @@ For information about the preparation of all specific input maps and data we ref
 1. Catchment [🔨](https://github.com/vjetten/openlisem/wiki/Preparing-Topography)
 1. Land use [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Land-Use)
 1. Soil properties & Infiltration [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Soil-Properties)
-1. Channels [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Channels) [🔣 }(https://github.com/vjetten/openlisem/wiki/General-process-options#channels--rivers)
+1. Channels [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Channels) [🔣 ](https://github.com/vjetten/openlisem/wiki/General-process-options#channels--rivers)
 1. Infrastructure [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Infrastructure) [🔣 ](https://github.com/vjetten/openlisem/wiki/General-process-options#infrastructure) 
 
 ## Output & results
