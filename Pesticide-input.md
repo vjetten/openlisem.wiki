@@ -1,4 +1,13 @@
-⚠️ The pesticide module is currently under development, and is not active in the current released version of openLISEM
+ 🚧 **The pesticide extension in OpenLISEM is under initial development, it is not yet fully integrated in the main code. It is not active in the current released version of openLISEM, but can be found in the branch `lisem-pest`. Initial testing and publication are currently in progress. Currently the following features work:**
+* **1D kinematic flow calculations of dissolved and particulate pesticide transport**  
+* **runfile based input of pesticide choices and options**  
+
+**The following features are planned for the second half of 2023:**  
+* **intergation with 2D dynamic wave flow routing**  
+* **full integration with other OpenLISEM options like channels, buildings etc.**  
+* **fully functional user interface**  
+
+***
 
 ***
 
