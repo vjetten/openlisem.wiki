@@ -14,7 +14,3 @@
 
 
 # [3. Development & Contributing](https://github.com/vjetten/openlisem/wiki/Development)
-* Reporting a bug
-* Development goals
-    * Code & features
-    * Wiki
