@@ -1,5 +1,3 @@
-◀️ 
-
 From the digital elevation model, several topography related maps can be created. 
 
 ## The LDD map
