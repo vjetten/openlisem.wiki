@@ -1,6 +1,6 @@
 # Welcome to the OpenLISEM wiki
 
-**note: (May 2023) This wiki is currently under initial development and not yet complete!**
+> 🚧 This wiki is an initial version and many section still [need attention](https://github.com/vjetten/openlisem/wiki/Development)!
 
 ***
 
