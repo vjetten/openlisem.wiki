@@ -29,4 +29,61 @@ Kd | Partition between DP and PP  | L kg-1 | 1 - 100000   | double | Always
 rho | Bulk density of the mixin glayer | g kg-1 | 500 - 2650 | double | Always
 Pesticide name | The name of the modeled pesticide which   is used in the output | - | - | character | Always
 
+## Creating input maps for pesticides  
+Below a each input map is discussed and options to obtain data for them presented.
 
+_pcmixsoil – PP concentration in the mixing layer_   
+The pesticide concentrations at the start of the event are required as input. This can be obtained form field measurements but these will often not be available. An alternative is to use a long term pesticide fate model to estimate the field and mixing layer concentrations at the start of the rainfall event (e.g. PEARL (Van den Berg et al., 2016)). For an example application of long term modelling see [paper number 3].
+
+_pcsoil1 – PP concentration in the deeper soil_  
+The concentration in the deeper soil can be set equal to the mixing layer at the start. In theory it is expected that the concentration will decrease over the soil depth [refs]. The depth of the pesticide concentration in the soil should not exceed the modelled soil depth of OpenLISEM.  
+
+_pcmixwat – DP concentration in the mixing layer_   
+If the DP concentration in the mixing layer is not known from observations or a model, the dissolved phase concentration can be estimated by assuming the soil-water partitioning is in equilibrium, equilibration times are generally between minutes to several hours (Wauchope et al., 2002; Zhou et al., 2022) so if there is no pesticide application on the day of the rainfall event, this is a safe assumption.  
+
+_pestmixdep – depth of the mixing layer_  
+The thickness of the mixing layer is currently a calibration value. The exact value is difficult to measure, several lab experiments report values between 1 and 25 mm (Ahuja and Lehman, 1983; Havis et al., 1992).  
+
+_pestsoildep1 – depth of the deeper soil pesticide profile_  
+This value can be obtained from measurements or model output. In the current version of OLP only 1 soil layer and concentration is modelled, if needed this can be increased in future versions.  
+
+All input maps should be stored in the map directory of the OpenLISEM run.
+
+## Pesticide specific runfile options  
+
+**Model setup**  
+The sections with input or options in the runfile are marked as: `[section name] `.
+
+In the `[General options]` section two options are available for pesticides:
+
+```
+Include Pesticides=0	   0 = not active, 1 = active
+Report Pesticides=0	   0 = not active, 1 = save map series with pesticide dynamics
+```
+
+To activate the pesticide module set `Include Pesticides=1`. To save map series of all pesticide variables set `Report Pesticides=1`. This will store maps with concentrations, fluxes and masses of dissolved and particulate pesticides for the timestep as chosen in the user interface (see figure below). Saving map series will increase computation time and takes significant storage space, so only use this when the output is required!
+
+<p align="center">
+  <img width="367" height="325" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/pesticide_report_maps.png">
+</p>
+
+**Pesticide description**  
+The next relevant section in the runfile is the `[Pesticides]` section, here the pesticide name, characteristics and the soil bulk density have to be given, for value ranges see table above.
+
+The following options must be specified in the runfile:
+
+```
+Pesticide name=foobicide
+Kd pesticide=0.0
+Kfilm pesticide=0.0
+Kr pesticide=0.0
+Rho mixing layer=0.0
+```
+
+**The map database** 
+
+The required input maps are loaded based on the default names. If different map names are used, the correct files can be selected using the map database tab (see figure below). The map names can also be adjusted in the second `[Pesticides]` runfile section totally at the bottom of the runfile.
+
+<p align="center">
+  <img width="556" height="253" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/pesticide_map_db.png">
+</p>
