@@ -13,8 +13,8 @@ The run file is a text file that can be generated simply by pressing the save fi
 If you select “add time” a subfolder with a timestamp will be created each time you press the run button to separate the results of each run (careful, this can easily take up a lot of space). 
 
 ## Simulation times
-The timestep is given in seconds, rule of thumb is to let the timestep in seconds not be more than twice the gridcell size in meters. Choose a timestep by trial and error. The timestep will influence the results because of averaging over larger timesteps, especially when using a kinematic wave for flow. 
+The **timestep** is given in seconds, rule of thumb is to let the timestep in seconds not be more than twice the gridcell size in meters. Choose a timestep by trial and error. The timestep will influence the results because of averaging over larger timesteps, especially when using a kinematic wave for flow.  
 Note that the hydrological processes and kinematic wave flow are executed with this timestep, while the 2D flow has its own internal timestep, that is adapted to the needs of the numerical solution.
-Depending on the choice of flow equations the timestep for the 2D flow will be a fraction of this timestep
-Begin and end time: given in day numbers and minute numbers (ddd:mmmm) from 1-366 and 0-1440. The meteorological input follows the same format. Note that the timespan in the meteo input should cover the begin and end time of the interface.
+Depending on the choice of flow equations the timestep for the 2D flow will be a fraction of this timestep.  
+**Begin and end time**: given in day numbers and minute numbers (ddd:mmmm) from 1-366 and 0-1440. The meteorological input follows the same format. Note that the timespan in the meteo input should cover the begin and end time of the interface.
 
