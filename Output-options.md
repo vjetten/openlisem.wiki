@@ -20,8 +20,8 @@ Units for flow and erosion can be chosen for the screen and file output.
 
 **Map output**  
 The values of the last timestep are saved for the main hydrological, hydraulic and erosion processes. 
-Hydrological maps of the totals are in mm. The maximum values display the maximum water height, velocity or momentum obtained of the entire run in a cell. NOTE: the these maxima are not reached at the same moment, as water travels downstream/downslope. So the maximum value maps do not display a situation at a given moment in time.  
-Note that values in the soil loss map can be positive (net erosion) or negative (net deposition).
+Hydrological maps of the totals are in mm. The maximum values display the maximum water height, velocity or momentum obtained of the entire run in a cell.  
+NOTE: the these maxima are not reached at the same moment, as water travels downstream/downslope. So the maximum value maps do not display a situation at a given moment in time. Values in the soil loss map can be positive (net erosion) or negative (net deposition).
 
 **Timeseries**  
 Maps can also be saved for every timestep, or for every _X_ timesteps. The maps are saved in a PCRaster format: name0000.001, name0000.002 etc, where 'name' is the name given in the interface ('ro','int' etc.) and the extension number is the timestep number. In PCRaster/NutShell these maps can be displayed as a movie.
