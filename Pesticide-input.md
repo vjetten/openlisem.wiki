@@ -14,20 +14,26 @@ To run the pesticide module of OpenLISEM-pesticide, the OpenLISEM model must alr
 
 > 📝 because currently no user interface is available for the pesticide module, all settings must be applied through the runfile!
 
-To activate the the pesticide module in OpenLISEM, the option ‘include pesticides’ must be activated in the runfile. The input for pesticides consist of five maps and four variables (see table below). Two maps are only required if erosion and PP transport is simulated, this depends on the option ‘[include erosion](https://github.com/vjetten/openlisem/wiki/General-process-options#erosion-processes)’ in OpenLISEM. The maps are the concentration of the pesticide in (1) DP and (2) PP of the mixing layer, the (3) concentration in PP of the deeper soil. Beside that the depth of (4) the mixing layer and of (5) the deeper soil PP profile. The variables are related to the simulated pesticide; the soil-water partitioning, the desorption rate and the mass transfer coefficient of the mixing layer. Besides that also the bulk density of the soil in the mixing layer is needed, a default value is 1500 $g\ kg^{-1}$.
+To activate the the pesticide module in OpenLISEM, the option ‘include pesticides’ must be activated in the runfile. The input for pesticides consist of five maps and four parameters (see table below). Two maps are only required if erosion and PP transport is simulated, this depends on the option ‘[include erosion](https://github.com/vjetten/openlisem/wiki/General-process-options#erosion-processes)’ in OpenLISEM. The five maps are the concentration of the pesticide in (1) DP and (2) PP of the mixing layer, the (3) concentration in PP of the deeper soil. Beside that the depth of (4) the mixing layer and of (5) the deeper soil PP profile. The four parameters are specific for the simulated pesticide; the soil-water partitioning, the mass transfer coefficient of the mixing layer, and the coefficient and exponent for the enrichment equation. Besides that, also the bulk density of the soil in the mixing layer is needed, a default value is 1500 $g\ kg^{-1}$. As default OLP simulates equilibrium sorption in the mixing layer, however also kinetic sorption can be simulated. For this a sorption rate (Kr) is required, which limits the rate of the sorption-desorption process. Besides that, also the bulk density of the soil in the mixing layer is needed, a default value is 1500 $g\ kg^{-1}$.
 
-Name | Description | unit | range | format | Required
+Name | Description | unit | range / **default value** $^1$ | format | Required
 -- | -- | -- | -- | -- | --
-pcmixwat | DP concentration in mixing layer | mg L-1 |   | Raster map | Always
-pcmixsoil | PP concentration in mixing layer | mg kg-1 |   | Raster map | Always
+pcmixwat | DP concentration in mixing layer | $mg\ L^{-1}$ |   | Raster map | Always
+pcmixsoil | PP concentration in mixing layer | $mg\ kg^{-1}$ |   | Raster map | Always
 pcsoil1 | PP concentration in deeper soil | mg kg-1 |   | Raster map | For PP
 pestmixdep | Mixing layer depth | m | 0.001 – 0.025 | Raster map | Always
-pestsoildep1 | Pesticide depth deeper soil | m | 1 | Raster map | For PP
-Kfilm | Mixing layer transfer rate | m sec-1 | 0 – 0.0001 | double | Always
-Kr | Desorption rate | sec-1 | 0.00001 – 0.005 | double | Always
-Kd | Partition between DP and PP  | L kg-1 | 1 - 100000   | double | Always
-rho | Bulk density of the mixin glayer | g kg-1 | 500 - 2650 | double | Always
+pestsoildep1 | Pesticide depth deeper soil | m | $z_m < z_s < soildep\ ^2$ | Raster map | For PP
+Kfilm | Mixing layer transfer rate | mm sec-1 | 0.00001 – 0.1 | double | Always
+Kd | Partition between DP and PP  | L kg-1 | 1 - 10000   | double | Always
+rho | Bulk density of the mixin glayer | g L-1 | 500 - 2650 | double | Always
+ERmax | Coefficient for enrichment ratio | - | 1-20; **7.4** | double | Optional
+ERbeta | Exponent for enrichment ratio | - | -0.01 - -0.05; **-0.2** | double | Optional
+Kr | Sorption rate | min-1 | 0.001 – 1; **-1** $^3$ | double | Optional
 Pesticide name | The name of the modeled pesticide which   is used in the output | - | - | character | Always
+
+$^1$ Default values are shown **bold**  
+$^2$ _soildep_ = the total soildepth _(m)_ as initialized in OpenLISEM  
+$^3$ The default value for Kr (-1) lets the model use equilibrium sorption
 
 ## Creating input maps for pesticides  
 Below a each input map is discussed and options to obtain data for them presented.
@@ -76,7 +82,9 @@ The following options must be specified in the runfile:
 Pesticide name=foobicide
 Kd pesticide=0.0
 Kfilm pesticide=0.0
-Kr pesticide=0.0
+ERbeta pesticide=-0.2
+Kr pesticide=-1.0
+ERmax pesticide=7.4
 Rho mixing layer=0.0
 ```
 
