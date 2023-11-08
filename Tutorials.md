@@ -14,4 +14,4 @@ Available datasets:
 
 Available tutorials:
 
-[**OpenLISEM-pesticide introduction.**]() This tutorial has a beginner level and will introduce you to the OpenLISEM model. The full input dataset is already prepared, so you are guide through setting up an OpenLISEM run. The main focus of this tutorial is on introducing the pesticide transport extension which is developed recently.
+[**OpenLISEM-pesticide introduction.**](https://github.com/vjetten/openlisem/wiki/Tutorial-introduction-OpenLISEM%E2%80%90pesticide) This tutorial has a beginner level and will introduce you to the OpenLISEM model. The full input dataset is already prepared, so you are guide through setting up an OpenLISEM run. The main focus of this tutorial is on introducing the pesticide transport extension which is developed recently.
