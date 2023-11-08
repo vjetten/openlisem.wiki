@@ -10,7 +10,7 @@ After completion of this tutorial, you will:
 - be able to test different scenario’s related to changing environmental conditions or reducing pollution, and understand the effects as simulated by OpenLISEM  
 
 Currently this tutorial is only tested for Windows operating systems.  
-[**Download .zip file with tutorial data**](/files/tutorials/test.txt)
+[**Download .zip file with tutorial data**](files/tutorials/test.txt)
 
 [[/images/catchment_map.png|height = 500px]]
 
