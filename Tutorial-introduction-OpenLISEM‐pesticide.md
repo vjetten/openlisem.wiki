@@ -9,8 +9,9 @@ After completion of this tutorial, you will:
 - be able to analyze basic simulation results at the outlet as well as spatially in the catchment  
 - be able to test different scenario’s related to changing environmental conditions or reducing pollution, and understand the effects as simulated by OpenLISEM  
 
-Currently this tutorial is only tested for Windows operating systems. The content of the tutorial can be downloaded below.
+Currently this tutorial is only tested for Windows operating systems.  
+[**Download .zip file with tutorial data**](/files/tutorials/test.txt)
 
-[[/images/catchment_map.tif| ]]
+[[/images/catchment_map.png|height = 500px]]
 
 
