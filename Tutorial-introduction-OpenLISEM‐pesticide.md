@@ -11,6 +11,6 @@ After completion of this tutorial, you will:
 
 Currently this tutorial is only tested for Windows operating systems. The content of the tutorial can be downloaded below.
 
-[[/images/catchment_map.tif| ]]
+[[/images/catchment_map.png| ]]
 
 
