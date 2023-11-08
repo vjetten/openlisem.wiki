@@ -5,6 +5,7 @@
 ### [Quick start](https://github.com/vjetten/openlisem/wiki/Getting-started)
 ### [Manual](https://github.com/vjetten/openlisem/wiki/Manual)
 ### Install & Compile
+### [Tutorials](https://github.com/vjetten/openlisem/wiki/Tutorials)
 
 # [2. Theory](https://github.com/vjetten/openlisem/wiki/Theory)
 ### [Hydrology](https://github.com/vjetten/openlisem/wiki/Hydrology)
