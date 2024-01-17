@@ -21,7 +21,7 @@ in all flows
 This wiki is designed as a guide for using OpenLISEM. For a first look see the [general introduction](https://github.com/vjetten/openlisem/wiki/Introduction) and the [quick start](https://github.com/vjetten/openlisem/wiki/getting-started). In the [manual](https://github.com/vjetten/openlisem/wiki/Manual) detailed information is provided to setup the input for a model run. The [theory](https://github.com/vjetten/openlisem/wiki/Theory) section explains the background and concepts used in OpenLISEM. Many topics in OpenLISEM are covered in three different sections, links between these topics are depicted with an icon: Input = [🔣](https://github.com/vjetten/openlisem/wiki/Input) , Data preparation = [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Data) and Theory = [📖](https://github.com/vjetten/openlisem/wiki/Theory). We aim to provide some tutorials to apply different functionalities of the model. OpenLISEM is an open source modelling project, and the model and wiki are under continuous [construction](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM)!
 
 ## openLISEM design  
-The model aims to be applicable on a variety of scales, from very detailed (1 ha in 1 m<sup>2 gridcells) to very large (5000 km^2 in 200 m^2 gridcells).
+The model aims to be applicable on a variety of scales, from very detailed (1 ha in 1 m<sup>2</sup> gridcells) to very large (5000 km<sup>2</sup> in 200 m<sup>2</sup> gridcells).
 
 OpenLISEM will run with practically any dataset it is given, which is however not a guarantee for good results. The user is assumed to be familiar with the physical meaning of the input maps, and unrealistic combinations of input values will therefore not be detected, but used as presented.
 
