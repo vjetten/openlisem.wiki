@@ -25,12 +25,11 @@ The model aims to be applicable on a variety of scales, it has been used in proj
 
 OpenLISEM will run with practically any dataset it is given, which is however not a guarantee for good results. The model is not 'smart' and will not warn you for unrealistic parameter values or unrealistic combination of parameters. This gives the user maximum flexibility, but also assumes that you know what you are doing, and are familiar with the physical meaning of the input maps, as wellas have a basic understanding of the processes involved. 
 
-Emphasis is put on detail: characteristic about the model is the capacity to handle sub-gridcell surface properties (Figure 1). A gridcell can contain a bare soil, crusted/compacted soil, vegetated surface, a road, a building and a channel. These surface characteristics are supplied in separate layers as fractions of the total cell area. The base layer is formed by the soil surface with its hydrological characteristics and the user supplies additional maps that trigger additional hydrological processes in the model. The presence of a vegetation will, for example, result in interception on a part of the gridcell. The presence of a house will result in roof storage and a partly impermeable surface, and a road will have sedimentation but no infiltration or erosion. 
+Emphasis is put on detail: characteristic about the model is the capacity to handle sub-gridcell surface properties (Figure 1). A gridcell can contain a bare soil, crusted/compacted soil, vegetated surface, a road, a building and a channel. These surface characteristics are supplied in separate layers as fractions of the total cell area. The base layer is formed by the soil surface with its hydrological characteristics and the user supplies additional maps that trigger additional hydrological processes in the model. The presence of a vegetation will, for example, result in interception on a part of the gridcell. The presence of a building will result in roof storage and a partly impermeable surface, and a road will have sedimentation but no infiltration or erosion. 
 
 <p align="center">
   <img width="594" height="345" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/surface%20fractions.png">
 </p>
-
 
 **DISCLAIMER**  
 _No warranties, expressed or implied, are made that the computer programs described in
