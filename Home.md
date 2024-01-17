@@ -1,4 +1,6 @@
-# Welcome to the OpenLISEM wiki
+# 
+![openLisem](https://github.com/vjetten/openlisem/assets/7278459/39c06552-c71f-4f51-bc25-d85180dc6edd)
+Welcome to the OpenLISEM wiki
 
 > 🚧 This wiki is an initial version and many sections still [needs attention](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM#wiki-development)!
 
