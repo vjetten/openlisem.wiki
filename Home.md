@@ -4,7 +4,7 @@
 
 ***
 
-The Open Limburg Soil Erosion Model (OpenLISEM) is a physically based numerical model with the purpose of event based runoff, flooding and erosion modelling on a catchment scale. OpenLISEM uses a square grid to solve both cell specific processes, and the differential equations governing flow. 
+The Open Limburg Soil Erosion Model (OpenLISEM) is a physically based numerical model with the purpose of event based or continous runoff, flooding and erosion modelling on a catchment scale. OpenLISEM uses a square grid to solve both cell specific processes, and the differential equations governing flow. 
 The main features of OpenLISEM are:
 * Rainfall from different sources and interception by vegetation and buildings
 * Infiltration, soil hydrology, using 1 to 3 layers or a multilayer soil water balance 
