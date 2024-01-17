@@ -6,13 +6,19 @@
 
 The Open Limburg Soil Erosion Model (OpenLISEM) is a physically based numerical model with the purpose of event based runoff, flooding and erosion modelling on a catchment scale. OpenLISEM uses a square grid to solve both cell specific processes, and the differential equations governing flow. 
 The main features of OpenLISEM are:
-* Runoff flow
-* Channel flow
-* Channel flooding
+* Rainfall from different sources and interception by vegetation and buildings
+* Infiltration, soil hydrology, using 1 to 3 layers or a multilayer soil water balance 
+* Groundwater flow
+* Overlandflow flow in 1D (kinematic wave) or 2D (dynamic wave)
+* Channel flow (1D, kinematic wave)
+* Channel flooding (2D dynamic wave)
+in all flows
 * Erosion (splash and flow detachment)
-* Sediment transport
+* Sediment transport and deposition
 
-This wiki is designed as a guide for using OpenLISEM. For a first look see the [general introduction](https://github.com/vjetten/openlisem/wiki/Introduction) and the [quick start](https://github.com/vjetten/openlisem/wiki/getting-started). In the [manual](https://github.com/vjetten/openlisem/wiki/Manual) detailed information is provided to setup the input for a model run. The [theory](https://github.com/vjetten/openlisem/wiki/Theory) section explains the background and concepts used in OpenLISEM. Many topics in OpenLISEM are covered in three different sections, links between these topics are depicted with an icon: Input = [🔣](https://github.com/vjetten/openlisem/wiki/Input) , Data preparation = [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Data) and Theory = [📖](https://github.com/vjetten/openlisem/wiki/Theory) . We aim to provide some tutorials to apply different functionalities of the model. OpenLISEM is an open source modelling project, and the model and wiki are under continuous [construction](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM)!
+**IMPORTANT**: there are two different versions of LISEM. One is this model -openLISEM- the other is LISEMHazard maintained by Dr. Bastian van de Bout. LISEMHazard can simulate dslope stanility, mass movement and debrisflows, which openLISEM cannot. The other main difference is that openLISEM is both event based and continuous, while LISEMHazard is event based only. Mane model principles are the same but the code is different so the behaviour may not be the same. LISEMHazard can be found here: [https://lisemmodel.com/](https://lisemmodel.com/)
+
+This wiki is designed as a guide for using OpenLISEM. For a first look see the [general introduction](https://github.com/vjetten/openlisem/wiki/Introduction) and the [quick start](https://github.com/vjetten/openlisem/wiki/getting-started). In the [manual](https://github.com/vjetten/openlisem/wiki/Manual) detailed information is provided to setup the input for a model run. The [theory](https://github.com/vjetten/openlisem/wiki/Theory) section explains the background and concepts used in OpenLISEM. Many topics in OpenLISEM are covered in three different sections, links between these topics are depicted with an icon: Input = [🔣](https://github.com/vjetten/openlisem/wiki/Input) , Data preparation = [🔨](https://github.com/vjetten/openlisem/wiki/Prepare-Data) and Theory = [📖](https://github.com/vjetten/openlisem/wiki/Theory). We aim to provide some tutorials to apply different functionalities of the model. OpenLISEM is an open source modelling project, and the model and wiki are under continuous [construction](https://github.com/vjetten/openlisem/wiki/About-OpenLISEM)!
 
 ## OpenLISEM design  
 OpenLISEM will run with practically any dataset it is given, which is however not a guarantee for good results. The user is assumed to be familiar with the physical meaning of the input maps, and unrealistic combinations of input values will therefore not be detected, but used as presented.
