@@ -31,6 +31,11 @@ Emphasis is put on detail: characteristic about the model is the capacity to han
   <img width="594" height="345" src="https://github.com/vjetten/openlisem/blob/imgs_wiki/docs/imgs/surface%20fractions.png">
 </p>
 
+Most simulations use 2D overland flow in openLISEM, based on the SaintVenant equations for shallow flooding. The numerical solution is a'semi-implicit finite volume solution' (REF). The code is based on the [FULLSWOF](https://arxiv.org/abs/1204.3210) code (Delestre et al. REF). A Riemann solver is used to create mass and momentum continuity between cells. This means that the solution is not iterative, but the smallest timestep is found in the flow domain to solve the St Venant equations and therefore the timestep varies for the flow module. Because the implementation is fully parallel, the model is relatively fast and profits from processors with multiple cores. The flow uses directly DEM information, including terrain features, obstacles such as buildings or dykes, and depressions such as rainwater buffers and small dams. Because the model is originally an erosion model, erosion and sediment dynamics are available in all flows, which makes openLSIEM fairly unique. 
+
+
+
+
 **DISCLAIMER**  
 _No warranties, expressed or implied, are made that the computer programs described in
 this wiki are free from errors or are consistent with any particular standard of
