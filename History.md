@@ -6,17 +6,17 @@ LISEM was developed to predict effects of on-site conservation management (conse
 ## A brief history
 
 Over the years the LISEM model has been continuously developed based on many EU research projects and PhD researches. It is applied in many studies and projects all over the world. 
-LISEM (De Roo et al.)
-1989 - 1993 – Dutch government: first GIS integrated event-based erosion model, for soil conservation in the province of Limburg (NL).
-openLISEM (Jetten et al.)
-1993 - 2013 – Moved to windows and opensource, processes added: tillage effects, crusting and compaction, pesticides (various EU projects) 
-2013 – 2016 – Flooding and 2D flow, urban environments: buildings, storm drains, culverts, rain harvesting (World Bank and UNHabitat projects)
-2016 – 2020 – Sediment dynamics in all 2D flows, parallel processing
-2020 – 2022 – Continuous modelling, added Evapotranspiration, Groundwater and baseflow, Dams, large scale. 
-2022 - 2023 - Disolved and particulate pesticide dynamics in 1D flow (by Reindert Commelin) [🔣 ](https://github.com/vjetten/openlisem/wiki/Pesticide-input) [📖 ](https://github.com/vjetten/openlisem/wiki/Pesticides)
+* LISEM (De Roo et al.)
+* 1989 - 1993 – Dutch government: first GIS integrated event-based erosion model, for soil conservation in the province of Limburg (NL).
+* openLISEM (Jetten et al.)
+* 1993 - 2013 – Moved to windows and opensource, processes added: tillage effects, crusting and compaction, pesticides (various EU projects) 
+* 2013 – 2016 – Flooding and 2D flow, urban environments: buildings, storm drains, culverts, rain harvesting (World Bank and UNHabitat projects)
+* 2016 – 2020 – Sediment dynamics in all 2D flows, parallel processing
+* 2020 – 2022 – Continuous modelling, added Evapotranspiration, Groundwater and baseflow, Dams, large scale. 
+* 2022 - 2023 - Disolved and particulate pesticide dynamics in 1D flow (by Reindert Commelin) [🔣 ](https://github.com/vjetten/openlisem/wiki/Pesticide-input) [📖 ](https://github.com/vjetten/openlisem/wiki/Pesticides)
 
-LISEM DBASE Generator (Jetten)
-2022 - now - Development of a Database generator that creates a complete input dbase 
+* LISEM DBASE Generator (Jetten)
+* 2022 - now - Development of a Database generator that creates a complete input dbase 
 
-LISEMHAZARD (Van de Bout)
-2016 - 2023 – multi-hazard model: landslides and debris/mudflows, detailed, event based, disaster oriented (World Bank projects, Italy, China)
+* LISEMHAZARD (Van de Bout)
+* 2016 - 2023 – multi-hazard model: landslides and debris/mudflows, detailed, event based, disaster oriented (World Bank projects, Italy, China)
