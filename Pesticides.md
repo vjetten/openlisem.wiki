@@ -21,12 +21,14 @@ conceptual model image?
 
 This conceptual model can be described with equations for the governing processes. The flux of pesticides in runoff is described as:  
 
-$$\frac{1}{\Delta x} \cdot
+$$\frac{1}{\Delta x} \cdot \frac{\partial Q_{rw}}{\partial x}\cdot\frac{\partial C_{rw}A}{\partial t}=K_{film}\cdot (C_{mw}-C_{rw} )-q_{inf}\cdot C_{rw}$$
 
-1Δx∙∂Qrw∂x⋅∂CrwA∂t=Kfilm⋅Cmw-Crw-qinf⋅Crw#Eq.1
-where Δx is the cell size (m), C_{rw} the dissolved concentration of pesticides in the runoff (mg\ m^{-3}), Q the discharge of runoff {(m}^3\ {sec}^{-1}), A the cross-sectional area of the flow \left(m^2\right), x is distance in the direction of runoff \left(m\right), t is time \left(sec\right), K_{film} the transfer rate of the mixing layer \left(m\ {sec}^{-1}\right), C_{mw} the dissolved concentration of pesticides in the mixing layer (mg\ m^{-3}), q_{inf} the infiltration rate \left(m\ {sec}^{-1}\right).
+where $\Delta x$ is the cell size $(m)$, $C_{rw}$ the dissolved concentration of pesticides in the runoff $(mg\ m^{-3})$, $Q$ the discharge of runoff $(m^3\ sec^{-1})$, $A$ the cross-sectional area of the flow $(m^2)$, $x$ is distance in the direction of runoff $(m)$, $t$ is time $(sec)$, $K_{film}$ the transfer rate of the mixing layer $(m\ {sec}^{-1})$, $C_{mw}$ the dissolved concentration of pesticides in the mixing layer $(mg\ m^{-3})$, $q_{inf}$ the infiltration rate $(m\ {sec}^{-1})$.  
+
 The flux of dissolved pesticides in the mixing layer is calculated as:
-n⋅zm∂Cmw∂t=Kfilm⋅Cmw-Crw-qinf⋅Cmw-Crw-zm⋅ S#Eq.2
+
+$$n \cdot z_m\frac{\partial C_{mw}}{\partial t}=K_{film}\cdot\left(C_{mw}-C_{rw}\right)-q_{inf}\cdot\left(C_{mw}-C_{rw}\right)-k_m \cdot S$$
+
 
 where n is the soil porosity {(m}^3\ m^{-3}), z_m the depth of the mixing layer \left(m\right) and S is a sorption source or sink (mg kg-1 sec-1) either based on equilibrium sorption (Havis et al, 1992) or kinetic sorption (Joyce 2008). The equilibrium sorption source or sink is calculated as:
 
