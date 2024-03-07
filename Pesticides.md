@@ -17,7 +17,7 @@ When the pesticides are taken up by the runoff, either dissolved in water (disso
 
 These concentrations are influenced by transfer between the runoff and the mixing layer and lateral transport. The water related pesticide fluxes are (1) infiltration through the mixing layer to deeper soil layers, (2) dissolved phase overland runoff and (3) uptake of pesticides by diffusion, convection and turbulent mixing from the mixing layer into the runoff (Joyce et al., 2008). For sediments, the pesticide fluxes include (4) enriched uptake through splash or flow detachment into the runoff, (5) deposition onto the soil surface with deposited sediment and (6) suspended sediment flow which transports the pesticides sorbed to sediment particles downstream. Finally (7) within the soil matrix equilibrium sorption redistributes pesticides between the dissolved and particulate phase. Contrary to the conceptualization of Havis et al. (1992) we do not include dissolved pesticide concentrations in the precipitation but assume that this is negligible.
 
-conceptual model image?  
+[[/images/conceptual_model_pesticides.png|height = 500px]] 
 
 This conceptual model can be described with equations for the governing processes. The flux of pesticides in runoff is described as:  
 
