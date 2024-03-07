@@ -1,4 +1,4 @@
- 🚧 **The first official version of OpenLISEM-pesticide is published [(Commelin et al., 2024)](https://doi.org/10.1016/j.envsoft.2024.105960). The module is not yet fully integrated in the graphical user interface, see the [manual]() for further details.**
+ 🚧 **The first official version of OpenLISEM-pesticide is published [(Commelin et al., 2024)](https://doi.org/10.1016/j.envsoft.2024.105960). The module is not yet fully integrated in the graphical user interface, see the [manual](https://github.com/vjetten/openlisem/wiki/Pesticide-input) for further details.**
 
 ***
 
