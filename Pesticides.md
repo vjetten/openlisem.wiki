@@ -30,12 +30,13 @@ The flux of dissolved pesticides in the mixing layer is calculated as:
 $$n \cdot z_m\frac{\partial C_{mw}}{\partial t}=K_{film}\cdot\left(C_{mw}-C_{rw}\right)-q_{inf}\cdot\left(C_{mw}-C_{rw}\right)-k_m \cdot S$$
 
 
-where n is the soil porosity {(m}^3\ m^{-3}), z_m the depth of the mixing layer \left(m\right) and S is a sorption source or sink (mg kg-1 sec-1) either based on equilibrium sorption (Havis et al, 1992) or kinetic sorption (Joyce 2008). The equilibrium sorption source or sink is calculated as:
+where $n$ is the soil porosity $(m^3\ m^{-3})$, $z_m$ the depth of the mixing layer $(m)$ and $S$ is a sorption source or sink $(mg kg^{-1} sec^{-1})$ either based on equilibrium sorption (Havis et al, 1992) or kinetic sorption (Joyce 2008). The equilibrium sorption source or sink is calculated as:
 
 $$S = \left( C_{mw} - \frac{C_{mw} \cdot n + C_{ms}(1 - n) \rho_s}{n + K_d (1 - n) \rho_s} \right) \cdot \frac{n}{\Delta t}$$
 
-with \Delta t the discrete timestep in the model, K_d the soil-water partitioning coefficient (ml\ g^{-1}), \rho_s is the soil particle density (g cm-3) and, C_{ms} the sorbed concentration of pesticides in the mixing layer (mg\ m^{-3}). The flux of sorbed pesticides in the mixing layer is described with:
-∂Cms∂t= S-Sp⋅Cms⋅ε + Sf⋅Cms⋅ε+Sd⋅Crszm⋅ρb#Eq.4
+with $\Delta t$ the discrete timestep in the model, $K_d$ the soil-water partitioning coefficient $(ml\ g^{-1})$, $\rho_s$ is the soil particle density $(g\ cm^{-3})$ and, $C_{ms}$ the sorbed concentration of pesticides in the mixing layer $(mg\ m^{-3})$. The flux of sorbed pesticides in the mixing layer is described with:
+
+$$ \frac{\partial C_{ms}}{\partial t} = S - \frac{S_p \cdot C_{ms} \cdot \varepsilon + S_f \cdot C_{ms} \cdot \varepsilon + S_d \cdot C_{rs}}{z_m \cdot \rho_b}$$
 
 where S_p is the splash detachment rate (kg\ {sec}^{-1}\ m^{-2}), S_f is the flow detachment rate (kg\ {sec}^{-1}\ m^{-2}), S_d the deposition rate (kg\ {sec}^{-1}\ m^{-2}), \rho_b the soil bulk density (kg\ m^{-3}) and \varepsilon the enrichment ratio of the sorbed pesticide in the runoff compared to the mixing layer, calculated with:
 ε=α⋅Sjβ#Eq.5
