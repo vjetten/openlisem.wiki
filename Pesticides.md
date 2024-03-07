@@ -38,9 +38,12 @@ with $\Delta t$ the discrete timestep in the model, $K_d$ the soil-water partiti
 
 $$ \frac{\partial C_{ms}}{\partial t} = S - \frac{S_p \cdot C_{ms} \cdot \varepsilon + S_f \cdot C_{ms} \cdot \varepsilon + S_d \cdot C_{rs}}{z_m \cdot \rho_b}$$
 
-where S_p is the splash detachment rate (kg\ {sec}^{-1}\ m^{-2}), S_f is the flow detachment rate (kg\ {sec}^{-1}\ m^{-2}), S_d the deposition rate (kg\ {sec}^{-1}\ m^{-2}), \rho_b the soil bulk density (kg\ m^{-3}) and \varepsilon the enrichment ratio of the sorbed pesticide in the runoff compared to the mixing layer, calculated with:
-ε=α⋅Sjβ#Eq.5
-where \alpha is a coefficient for which 7.4 is proposed as a general value by Menzel (1980), Sj the specific detachment rate of either splash or flow detachment (kg ha-1) and β the exponent, which was found to be -0.2 for many soil and management types (Menzel 1980). Finally, the sorbed flux in suspended sediment is calculated as:
-1Δx⋅∂Qrs∂x⋅Sc∂CrsA∂t=Sp⋅Cms⋅ε + Sf⋅Cms⋅ε+Sd⋅Crs#Eq.6
+where $S_p$ is the splash detachment rate $(kg\ sec^{-1}\ m^{-2})$, $S_f$ is the flow detachment rate $(kg\ sec^{-1}\ m^{-2})$, $S_d$ the deposition rate $(kg\ sec^{-1}\ m^{-2})$, $\rho_b$ the soil bulk density $(kg\ m^{-3})$ and $\varepsilon$ the enrichment ratio of the sorbed pesticide in the runoff compared to the mixing layer, calculated with:
 
-with S_c the suspended sediment concentration in the runoff (kg\ m^{-3}).
+$$\varepsilon = \alpha \cdot S_j^{\beta}$$
+
+where $\alpha$ is a coefficient for which 7.4 is proposed as a general value by Menzel (1980), $S_j$ the specific detachment rate of either splash or flow detachment $(kg ha^{-1}) and $\beta$ the exponent, which was found to be -0.2 for many soil and management types (Menzel 1980). Finally, the sorbed flux in suspended sediment is calculated as:
+
+$$\frac{1}{\Delta x} \cdot \frac{\partial Q_{rs}}{\partial x} \cdot Sc \frac{\partial C_{rs} A}{\partial t} = S_p \cdot C_{ms} \cdot \varepsilon + S_f \cdot C_{ms} \cdot \varepsilon + S_d \cdot C_{rs}$$
+
+with $S_c$ the suspended sediment concentration in the runoff $(kg\ m^{-3})$.
