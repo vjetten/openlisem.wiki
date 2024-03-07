@@ -2,7 +2,7 @@
 * **1D kinematic flow calculations of dissolved and particulate pesticide transport**  
 * **runfile based input of pesticide choices and options**  
 
-**The following features are planned for the second half of 2023:**  
+**The following features are planned for 2024:**  
 * **intergation with 2D dynamic wave flow routing**  
 * **full integration with other OpenLISEM options like channels, buildings etc.**  
 * **fully functional user interface**  
