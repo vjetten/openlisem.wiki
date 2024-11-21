@@ -25,7 +25,7 @@ This error occurs because the runfile has absolute pathnames, which do not point
 
 `Map Directory`, `Result Directory`, `Rainfall Directory` and `Rainfall Map Directory` to point to the correct absolute paths.
 
-### Map or Variable not found! You could be using an old runfile, or a map is not present
+### ERROR - Map or Variable not found! You could be using an old runfile, or a map is not present
 
 This error can occur because a map the is required is not present in the map database. If the database however does run from the User Interface, the most likely reason is that the runfile is from an older version and some maps or variable options are not present in the runfile. To solve this error follow these steps:
 
