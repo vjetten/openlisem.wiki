@@ -21,29 +21,29 @@ These concentrations are influenced by transfer between the runoff and the mixin
 
 This conceptual model can be described with equations for the governing processes. The flux of pesticides in runoff is described as:  
 
-$$\frac{1}{\Delta x} \cdot \frac{\partial Q_{rw}}{\partial x}\cdot\frac{\partial C_{rw}A}{\partial t}=K_{film}\cdot (C_{mw}-C_{rw} )-q_{inf}\cdot C_{rw}$$
+$$\frac{1}{\Delta x} \left( \frac{\partial Q_{rw}}{\partial x}+\frac{\partial C_{rw}A}{\partial t} \right)=k_{film}\cdot (C_{mw}-C_{rw} )-q_{inf}\cdot C_{rw}$$
 
-where $\Delta x$ is the cell size $(m)$, $C_{rw}$ the dissolved concentration of pesticides in the runoff $(mg\ m^{-3})$, $Q$ the discharge of runoff $(m^3\ sec^{-1})$, $A$ the cross-sectional area of the flow $(m^2)$, $x$ is distance in the direction of runoff $(m)$, $t$ is time $(sec)$, $K_{film}$ the transfer rate of the mixing layer $(m\ {sec}^{-1})$, $C_{mw}$ the dissolved concentration of pesticides in the mixing layer $(mg\ m^{-3})$, $q_{inf}$ the infiltration rate $(m\ {sec}^{-1})$.  
+where $\Delta x$ is the cell size $(m)$, $C_{rw}$ the dissolved concentration of pesticides in the runoff $(mg\ m^{-3})$, $Q_{rw}$ the discharge of dissolved pesticides $(mg\ sec^{-1})$, $A$ the cross-sectional area of the flow $(m^2)$, $x$ is distance in the direction of runoff $(m)$, $t$ is time $(sec)$, $k_{film}$ the transfer rate of the mixing layer $(m\ {sec}^{-1})$, $C_{mw}$ the dissolved concentration of pesticides in the mixing layer $(mg\ m^{-3})$, $q_{inf}$ the infiltration rate $(m\ {sec}^{-1})$.  
 
 The flux of dissolved pesticides in the mixing layer is calculated as:
 
-$$n \cdot z_m\frac{\partial C_{mw}}{\partial t}=K_{film}\cdot\left(C_{mw}-C_{rw}\right)-q_{inf}\cdot\left(C_{mw}-C_{rw}\right)-k_m \cdot S$$
+$$n \cdot z_m\frac{\partial C_{mw}}{\partial t}=k_{film}\cdot\left(C_{mw}-C_{rw}\right)-q_{inf}\cdot\left(C_{mw}-C_{rw}\right)-z_m \cdot S$$
 
 
-where $n$ is the soil porosity $(m^3\ m^{-3})$, $z_m$ the depth of the mixing layer $(m)$ and $S$ is a sorption source or sink $(mg kg^{-1} sec^{-1})$ either based on equilibrium sorption (Havis et al, 1992) or kinetic sorption (Joyce 2008). The equilibrium sorption source or sink is calculated as:
+where $n$ is the soil porosity $(m^3\ m^{-3})$, $z_m$ the depth of the mixing layer $(m)$ and $S$ is a sorption source or sink $(mg\ m^{-3} sec^{-1})$ either based on equilibrium sorption (Havis et al, 1992) or kinetic sorption (Joyce 2008). The equilibrium sorption source or sink is calculated as:
 
-$$S = \left( C_{mw} - \frac{C_{mw} \cdot n + C_{ms}(1 - n) \rho_s}{n + K_d (1 - n) \rho_s} \right) \cdot \frac{n}{\Delta t}$$
+$$S = \left( C_{mw} - \frac{C_{mw} \cdot n + C_{ms}(1 - n) \rho_s}{n + k_d (1 - n) \rho_s} \right) \cdot \frac{n}{\Delta t}$$
 
-with $\Delta t$ the discrete timestep in the model, $K_d$ the soil-water partitioning coefficient $(ml\ g^{-1})$, $\rho_s$ is the soil particle density $(g\ cm^{-3})$ and, $C_{ms}$ the sorbed concentration of pesticides in the mixing layer $(mg\ m^{-3})$. The flux of sorbed pesticides in the mixing layer is described with:
+with $\Delta t$ the discrete timestep in the model, $k_d$ the soil-water partitioning coefficient $(ml\ g^{-1})$, $\rho_s$ is the soil particle density $(g\ cm^{-3})$ and, $C_{ms}$ the sorbed concentration of pesticides in the mixing layer $(mg\ m^{-3})$. The flux of sorbed pesticides in the mixing layer is described with:
 
-$$ \frac{\partial C_{ms}}{\partial t} = S - \frac{S_p \cdot C_{ms} \cdot \varepsilon + S_f \cdot C_{ms} \cdot \varepsilon + S_d \cdot C_{rs}}{z_m \cdot \rho_b}$$
+$$ \frac{\partial C_{ms}}{\partial t} = \frac{S}{\rho_s} - \frac{S_p \cdot C_{ms} \cdot \varepsilon + S_f \cdot C_{ms} \cdot \varepsilon + S_d \cdot C_{rs}}{z_m \cdot \rho_b}$$
 
 where $S_p$ is the splash detachment rate $(kg\ sec^{-1}\ m^{-2})$, $S_f$ is the flow detachment rate $(kg\ sec^{-1}\ m^{-2})$, $S_d$ the deposition rate $(kg\ sec^{-1}\ m^{-2})$, $\rho_b$ the soil bulk density $(kg\ m^{-3})$ and $\varepsilon$ the enrichment ratio of the sorbed pesticide in the runoff compared to the mixing layer, calculated with:
 
 $$\varepsilon = \alpha \cdot S_j^{\beta}$$
 
-where $\alpha$ is a coefficient for which 7.4 is proposed as a general value by Menzel (1980), $S_j$ the specific detachment rate of either splash or flow detachment $(kg ha^{-1}) and $\beta$ the exponent, which was found to be -0.2 for many soil and management types (Menzel 1980). Finally, the sorbed flux in suspended sediment is calculated as:
+where $\alpha$ is a coefficient for which 7.4 is proposed as a general value by Menzel (1980), $S_j$ the specific detachment rate of either splash or flow detachment $(kg\ m^{-2}\ sec^{-1}) and $\beta$ the exponent, which was found to be -0.2 for many soil and management types (Menzel 1980). Finally, the sorbed flux in suspended sediment is calculated as:
 
-$$\frac{1}{\Delta x} \cdot \frac{\partial Q_{rs}}{\partial x} \cdot Sc \frac{\partial C_{rs} A}{\partial t} = S_p \cdot C_{ms} \cdot \varepsilon + S_f \cdot C_{ms} \cdot \varepsilon + S_d \cdot C_{rs}$$
+$$\frac{1}{\Delta x} \left( \frac{\partial Q_{rs}}{\partial x} + Sc \frac{\partial C_{rs} A}{\partial t} \right) = S_p \cdot C_{ms} \cdot \varepsilon + S_f \cdot C_{ms} \cdot \varepsilon + S_d \cdot C_{rs}$$
 
-with $S_c$ the suspended sediment concentration in the runoff $(kg\ m^{-3})$.
+with $Q_{rs}$ the discharge of sorbed pesticides $mg\ sec^{-1}$ and $S_c$ the suspended sediment concentration in the runoff $(kg\ m^{-3})$.
