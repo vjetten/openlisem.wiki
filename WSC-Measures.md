@@ -13,10 +13,12 @@ In the section below multiple measures are described with examples and explanati
 ### Additional surface storage
 A measure to reduce runoff form hill slopes is to increase the storage on the soil surface. In OpenLISEM surface storage is described with the 'random roughness' (RR - cm) which is defined as the standard deviation of roughness within a raster cell perpendicular to the slope. An example of measures to increase the surface storage can be in-furrow micro dams in potato cultivation. These micro dams increase the surface storage in a structured way. 
 
-<<figure barbuttes>>
+[[/images/micro-dams_example.png|height = 500px]]
 
-A method to simulate this in OpenLISEM is adjusting the RR for the additional storage. The RR is used in OpenLISEM to calculate the micro-depression storage which is corrected for slope [theory](https://github.com/vjetten/openlisem/wiki/Interception#storage)
+A method to simulate this in OpenLISEM is adjusting the input RR for the additional storage. The RR is used in OpenLISEM to calculate the micro-depression storage which is corrected for slope [📖](https://github.com/vjetten/openlisem/wiki/Interception#storage). To achieve this a map with the additional surface storage depth (cm) by the implemented measures is required. This can be calculated by estimating the volume of water that can be stored by the measure on a square meter when the slope of the field is 0%. A PCRaster script is developed to recalculate this to RR, this script can be downloaded [here](test).
 
+example:
+The micro dams in the image above can each store 8 liters of water on a flat slope. After counting in the field we estimate 3 micro dams per square meter. This means the additional storage is 8 * 3 = 24 liter per square meter or 2.4 cm additional storage depth.
 
 ## Soil conservation measures
 
