@@ -32,8 +32,3 @@ For overland flow the default is Govers, which after tests shows to be valid for
 Sediment is simulated in two layers: suspended and bedload. Transport capacities can be different for each layer, see below. The water depth is divided into a bedload layer depth and a suspended layer depth. Suspended transport is based on the $D_{50}$ (median) value of the grainsize distribution, bedload on the upper D90 (upper 90% grainsize). Detachment and deposition are reported as the sum of the two.
 
 When the water hight in channels increases, diffusion [📖 ](https://github.com/vjetten/openlisem/wiki/Diffusion) can have a substantial impact on suspended sediment transport, this can be included.
-
-## Conservation measures
-**Sediment trap**: cells that trap all sediment (to simulate e.g. hedgerows or sediment traps) but not water. This uses the map `sedretmax.map`, which has the maximum sediment retention in $m^3$. The bulk density value is used to convert $kg$ deposition to $m^3$). There is no splash and flow detachment, and the water is slowed down by the Manning's n factor given in the interface. When the trap is full the Manning’s n returns to normal. 
- 
-**Grass strip**: defined as the width within cells with a grass strip. Be aware of diagonal LDD connections crossing corners of the grass strip when using the kinematic wave! The Manning's n of a grass strip slows down the water, 0.2 is a high value for long grass. It is assumed that grass strips have no detachment but only sedimentation. 
