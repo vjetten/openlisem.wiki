@@ -1,0 +1,1 @@
+With OpenLISEM many different water retention and soil conservation measures can be simulated. These measures are often included in model scenario studies to understand and quantify the effect of the implementation of different measures on runoff, flooding and soil erosion.
