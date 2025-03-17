@@ -23,6 +23,6 @@
 1. [Erosion](https://github.com/vjetten/openlisem/wiki/Erosion-options)
     * [Splash detachment](https://github.com/vjetten/openlisem/wiki/Erosion-options#splash-detachment--)
     * [Flow detachment](https://github.com/vjetten/openlisem/wiki/Erosion-options#flow-detachment-and-transport)
-1. [Water retention & Soil conservation measures](https://github.com/vjetten/openlisem/wiki/Erosion-options#conservation-measures)
+1. [Water retention & Soil conservation measures](https://github.com/vjetten/openlisem/wiki/WSC-Measures)
 1. [Calibration](https://github.com/vjetten/openlisem/wiki/Calibration)
 1. [Pesticides](https://github.com/vjetten/openlisem/wiki/Pesticide-input)
