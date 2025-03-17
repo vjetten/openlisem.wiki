@@ -17,9 +17,10 @@ A measure to reduce runoff form hill slopes is to increase the storage on the so
 
 A method to simulate this in OpenLISEM is adjusting the input RR for the additional storage. The RR is used in OpenLISEM to calculate the micro-depression storage which is corrected for slope [📖](https://github.com/vjetten/openlisem/wiki/Interception#storage). To achieve this a map with the additional surface storage depth (cm) by the implemented measures is required. This can be calculated by estimating the volume of water that can be stored by the measure on a square meter when the slope of the field is 0%. A PCRaster script is developed to recalculate this to RR, this script can be found [here](files/PCRscripts/Additional_roughness_to_RR.mod).
 
-> **Example:**  
+> :bulb: **Example:**  
 The micro dams in the image above can each store 8 liters of water on a flat slope. We estimate 3 micro dams per square meter. This means the additional storage is 8 * 3 = 24 liter per square meter or 2.4 cm additional storage depth.
 
+:construction: the information below on this page has to be updated (2025-03-17)
 ## Soil conservation measures
 
 **Sediment trap**: cells that trap all sediment (to simulate e.g. hedgerows or sediment traps) but not water. This uses the map `sedretmax.map`, which has the maximum sediment retention in $m^3$. The bulk density value is used to convert $kg$ deposition to $m^3$). There is no splash and flow detachment, and the water is slowed down by the Manning's n factor given in the interface. When the trap is full the Manning’s n returns to normal. 
