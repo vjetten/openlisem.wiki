@@ -1,7 +1,21 @@
 With OpenLISEM many different water retention and soil conservation measures can be simulated. These measures are often included in model scenario studies to understand and quantify the effect of the implementation of different measures on runoff, flooding and soil erosion.
 
-## Water retention measures
+In the below description we aim to simulate each measure with a process based approach. The parameters that are changed by a measure are adapted in the model input.
 
+## Water retention measures
+Water retention measures mostly influence one or more of three main processes:
+1. increased infiltration
+1. increased storage
+1. decreased flow speed
+
+In the section below multiple measures are described with examples and explanation how to implement these into OpenLISEM. Often other measures can be implemented by adapting the approach used for the examples below.
+
+### Additional surface storage
+A measure to reduce runoff form hill slopes is to increase the storage on the soil surface. In OpenLISEM surface storage is described with the 'random roughness' (RR - cm) which is defined as the standard deviation of roughness within a raster cell perpendicular to the slope. An example of measures to increase the surface storage can be in-furrow micro dams in potato cultivation. These micro dams increase the surface storage in a structured way. 
+
+<<figure barbuttes>>
+
+A method to simulate this in OpenLISEM is adjusting the RR for the additional storage. 
 
 
 ## Soil conservation measures
