@@ -15,7 +15,7 @@ A measure to reduce runoff form hill slopes is to increase the storage on the so
 
 <<figure barbuttes>>
 
-A method to simulate this in OpenLISEM is adjusting the RR for the additional storage. 
+A method to simulate this in OpenLISEM is adjusting the RR for the additional storage. The RR is used in OpenLISEM to calculate the micro-depression storage which is corrected for slope [theory](https://github.com/vjetten/openlisem/wiki/Interception#storage)
 
 
 ## Soil conservation measures
