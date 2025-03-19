@@ -21,7 +21,23 @@ A method to simulate this in OpenLISEM is adjusting the input RR for the additio
 > :bulb: **Example:**  
 The micro dams in the image above can each store 8 liters of water on a flat slope. We estimate 3 micro dams per square meter. This means the additional storage is 8 * 3 = 24 liter per square meter or 2.4 cm additional storage depth.
 
+### Swales
+
+Swales are ditch and dike features along the contour of the hillslope. The soil taken from the ditch is added as a dike downstream to create a buffer area for water the flows down the field.
+
+[[/images/swales_example.png|height = 500px]]  
+*Installed swale that captured runoff, the dike can be vegetated. source to be added!*
+
+In OpenLISEM the best implementation of swales depends on the soimulated resolution and the used numerical solution for overland flow. 
+1D kinematic wave does not alow for sinks in the landscape, so the buffer capacity of the swales cannot be modelled in the DEM. With the 2D dynamic wave sinks are possible and will be filled with water before further runoff occurs.
+
 :construction: the information below on this page has to be updated (2025-03-17)
+
+When a high resolution is used in OpenLISEM, the dimensions of the swales correspond roughly with the cell sizes. In this case the swales can be modelled by lowering some cells to simulate the ditch and increasing the height of the next downstream cell to simulate the dike. A example PCraster script was made to implement this option. This script has the following functionality:
+
+
+
+
 ## Soil conservation measures
 
 **Sediment trap**: cells that trap all sediment (to simulate e.g. hedgerows or sediment traps) but not water. This uses the map `sedretmax.map`, which has the maximum sediment retention in $m^3$. The bulk density value is used to convert $kg$ deposition to $m^3$). There is no splash and flow detachment, and the water is slowed down by the Manning's n factor given in the interface. When the trap is full the Manning’s n returns to normal. 
