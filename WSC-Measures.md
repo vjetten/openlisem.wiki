@@ -31,15 +31,13 @@ Swales are ditch and dike features along the contour of the hillslope which aim 
 In OpenLISEM the best implementation of swales depends on the soimulated resolution and the used numerical solution for overland flow. 
 1D kinematic wave does not alow for sinks in the landscape, so the buffer capacity of the swales cannot be modelled in the DEM. With the 2D dynamic wave sinks are possible and will be filled with water before further runoff occurs.
 
-:construction: the information below on this page has to be updated (2025-03-17)
-
 When a high resolution raster grid is used in OpenLISEM, the dimensions of the swales correspond roughly with the cell sizes. In this case the swales can be modelled by lowering some cells to simulate the ditch and increasing the height of the next downstream cell to simulate the dike. A example PCraster script was made to implement this [option](files/PCRscripts/Swales_buffers.mod). This script has the following functionality:
 - swales will be placed at a given elevation interval along the contours.
 - swales can be located in a specific landuse class or over the whole area.
 - the height of the dike and the depth of the ditch can be given, the width of both equals the cell size.
 - the hydraulic conductivity in the ditch can be adjusted.
 
-
+:construction: the information below on this page has to be updated (2025-03-20)
 
 ## Soil conservation measures
 
